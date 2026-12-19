@@ -155,10 +155,10 @@
       "owner": "nodejs",
       "url": "https://github.com/nodejs/node",
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "stars": 122614,
+      "stars": 122621,
       "starsToday": 48,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "is-a-dev/register": {
       "name": "register",
@@ -275,10 +275,10 @@
       "owner": "Leonxlnx",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "stars": 131278,
+      "stars": 131340,
       "starsToday": 438,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ryanmcdermott/clean-code-javascript": {
       "name": "clean-code-javascript",
@@ -1275,10 +1275,10 @@
       "owner": "Javis603",
       "url": "https://github.com/Javis603/token-monitor",
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
-      "stars": 4747,
+      "stars": 4755,
       "starsToday": 76,
       "addedAt": "2026-08-26T13:16:37.747Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "github/awesome-copilot": {
       "name": "awesome-copilot",
@@ -1335,10 +1335,10 @@
       "owner": "openai",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
-      "stars": 12233,
+      "stars": 12256,
       "starsToday": 434,
       "addedAt": "2026-08-27T22:16:14.871Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "tt-a1i/archify": {
       "name": "archify",
@@ -1405,10 +1405,10 @@
       "owner": "asgeirtj",
       "url": "https://github.com/asgeirtj/system_prompts_leaks",
       "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
-      "stars": 74906,
+      "stars": 74915,
       "starsToday": 50,
       "addedAt": "2026-08-29T20:55:39.595Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "OpenWhispr/openwhispr": {
       "name": "openwhispr",
@@ -1465,10 +1465,10 @@
       "owner": "Neet-Nestor",
       "url": "https://github.com/Neet-Nestor/Telegram-Media-Downloader",
       "description": "A script allowing you to download images and videos from Telegram web even if the group restricts downloading.",
-      "stars": 7118,
+      "stars": 7119,
       "starsToday": 27,
       "addedAt": "2026-08-31T13:51:43.562Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "prettier/prettier": {
       "name": "prettier",
@@ -2335,10 +2335,10 @@
       "owner": "chinese-poetry",
       "url": "https://github.com/chinese-poetry/chinese-poetry",
       "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库, 唐宋两朝近一万四千古诗人, 接近5.5万首唐诗加26万宋诗. 两宋时期1564位词人，21050首词。",
-      "stars": 54878,
+      "stars": 54880,
       "starsToday": 17,
       "addedAt": "2026-10-10T12:32:42.870Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "MagicMirrorOrg/MagicMirror": {
       "name": "MagicMirror",
@@ -3065,20 +3065,20 @@
       "owner": "HiveForensics-AI",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "stars": 360,
+      "stars": 419,
       "starsToday": 12,
       "addedAt": "2026-12-17T13:06:09.026Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "helloyanis/age-verification-bypass": {
       "name": "age-verification-bypass",
       "owner": "helloyanis",
       "url": "https://github.com/helloyanis/age-verification-bypass",
       "description": "Extension to bypass age verification on some websites",
-      "stars": 1793,
+      "stars": 1802,
       "starsToday": 121,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "typescript": {
@@ -3467,10 +3467,10 @@
       "owner": "CodebuffAI",
       "url": "https://github.com/CodebuffAI/freebuff",
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
-      "stars": 14909,
+      "stars": 14919,
       "starsToday": 57,
       "addedAt": "2026-08-05T09:06:06.921Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "cloudflare/computer": {
       "name": "computer",
@@ -3597,10 +3597,10 @@
       "owner": "CherryHQ",
       "url": "https://github.com/CherryHQ/cherry-studio",
       "description": "Your AI workspace for models, agents, and productivity.",
-      "stars": 54568,
+      "stars": 54571,
       "starsToday": 39,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "QwenLM/qwen-code": {
       "name": "qwen-code",
@@ -3927,10 +3927,10 @@
       "owner": "yikart",
       "url": "https://github.com/yikart/AiToEarn",
       "description": "Let's use AI to Earn!",
-      "stars": 30471,
+      "stars": 30496,
       "starsToday": 248,
       "addedAt": "2026-08-09T13:15:49.422Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "InsForge/InsForge": {
       "name": "InsForge",
@@ -4557,10 +4557,10 @@
       "owner": "immich-app",
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
-      "stars": 122122,
+      "stars": 122240,
       "starsToday": 197,
       "addedAt": "2026-08-17T13:05:46.308Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "agalwood/Motrix": {
       "name": "Motrix",
@@ -5607,10 +5607,10 @@
       "owner": "pascalorg",
       "url": "https://github.com/pascalorg/editor",
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
-      "stars": 26386,
+      "stars": 26393,
       "starsToday": 58,
       "addedAt": "2026-09-07T12:33:39.547Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Nutlope/logocreator": {
       "name": "logocreator",
@@ -6207,10 +6207,10 @@
       "owner": "westpoint-io",
       "url": "https://github.com/westpoint-io/mimik",
       "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
-      "stars": 2679,
+      "stars": 2702,
       "starsToday": 261,
       "addedAt": "2026-09-23T11:37:37.988Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "thedotmack/claude-mem": {
       "name": "claude-mem",
@@ -6467,10 +6467,10 @@
       "owner": "ag-ui-protocol",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "stars": 23118,
+      "stars": 23129,
       "starsToday": 105,
       "addedAt": "2026-10-01T13:16:02.134Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Effect-TS/effect": {
       "name": "effect",
@@ -7597,10 +7597,10 @@
       "owner": "RocketChat",
       "url": "https://github.com/RocketChat/Rocket.Chat",
       "description": "Open-source, secure collaboration for defense and government.",
-      "stars": 46673,
+      "stars": 46676,
       "starsToday": 32,
       "addedAt": "2026-11-12T19:54:18.031Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "callstack/agent-device": {
       "name": "agent-device",
@@ -7937,10 +7937,10 @@
       "owner": "AienTech",
       "url": "https://github.com/AienTech/dossier",
       "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
-      "stars": 6156,
+      "stars": 6167,
       "starsToday": 125,
       "addedAt": "2026-12-09T11:23:03.930Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "agentvivekkumar/dontbemichael": {
       "name": "dontbemichael",
@@ -8207,10 +8207,10 @@
       "owner": "Leonxlnx",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 4934,
+      "stars": 5158,
       "starsToday": 1319,
       "addedAt": "2026-12-17T13:06:09.026Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Expensify/App": {
       "name": "App",
@@ -8287,20 +8287,20 @@
       "owner": "hoppscotch",
       "url": "https://github.com/hoppscotch/hoppscotch",
       "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
-      "stars": 81156,
+      "stars": 81160,
       "starsToday": 9,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "tobi/qmd": {
       "name": "qmd",
       "owner": "tobi",
       "url": "https://github.com/tobi/qmd",
       "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
-      "stars": 32140,
+      "stars": 32145,
       "starsToday": 22,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "cynicalight/NeoRead": {
       "name": "NeoRead",
@@ -8310,7 +8310,7 @@
       "stars": 1020,
       "starsToday": 12,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "python": {
@@ -8679,10 +8679,10 @@
       "owner": "Shubhamsaboo",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 148570,
+      "stars": 148582,
       "starsToday": 126,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "django/django": {
       "name": "django",
@@ -9699,10 +9699,10 @@
       "owner": "0x4m4",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "stars": 15557,
+      "stars": 15672,
       "starsToday": 334,
       "addedAt": "2026-08-17T13:05:46.308Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "microsoft/qlib": {
       "name": "qlib",
@@ -10059,20 +10059,20 @@
       "owner": "rohitg00",
       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
       "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "stars": 83652,
+      "stars": 83669,
       "starsToday": 110,
       "addedAt": "2026-08-24T13:13:07.036Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "HKUDS/Vibe-Trading": {
       "name": "Vibe-Trading",
       "owner": "HKUDS",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 40499,
+      "stars": 40629,
       "starsToday": 241,
       "addedAt": "2026-08-24T13:13:07.036Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "langchain-ai/deepagents": {
       "name": "deepagents",
@@ -10299,10 +10299,10 @@
       "owner": "p-e-w",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "stars": 47932,
+      "stars": 47957,
       "starsToday": 218,
       "addedAt": "2026-08-29T20:55:39.595Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "kaifcodec/user-scanner": {
       "name": "user-scanner",
@@ -11069,10 +11069,10 @@
       "owner": "google-gemini",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 6944,
+      "stars": 7031,
       "starsToday": 464,
       "addedAt": "2026-09-12T10:47:37.504Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "simonlin1212/TradingAgents-astock": {
       "name": "TradingAgents-astock",
@@ -12039,10 +12039,10 @@
       "owner": "ahujasid",
       "url": "https://github.com/ahujasid/mcp-for-blender",
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
-      "stars": 40060,
+      "stars": 40086,
       "starsToday": 197,
       "addedAt": "2026-10-15T11:29:47.382Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ShawnPana/phone-harness": {
       "name": "phone-harness",
@@ -12129,10 +12129,10 @@
       "owner": "sickn33",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 51973,
+      "stars": 52082,
       "starsToday": 83,
       "addedAt": "2026-10-20T11:37:39.696Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "luongnv89/claude-howto": {
       "name": "claude-howto",
@@ -12359,10 +12359,10 @@
       "owner": "FlashML-org",
       "url": "https://github.com/FlashML-org/FreeToken",
       "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
-      "stars": 18085,
+      "stars": 18090,
       "starsToday": 73,
       "addedAt": "2026-11-01T13:25:11.312Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "scenario-labs/skills": {
       "name": "skills",
@@ -13469,10 +13469,10 @@
       "owner": "commaai",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "stars": 66088,
+      "stars": 66156,
       "starsToday": 383,
       "addedAt": "2026-12-16T21:04:14.013Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Wan-Video/Wan2.1": {
       "name": "Wan2.1",
@@ -13489,10 +13489,10 @@
       "owner": "NVIDIA",
       "url": "https://github.com/NVIDIA/physicsnemo",
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "stars": 4034,
+      "stars": 4091,
       "starsToday": 305,
       "addedAt": "2026-12-18T12:46:12.024Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "timschneeb/awesome-shizuku": {
       "name": "awesome-shizuku",
@@ -13529,30 +13529,40 @@
       "owner": "google",
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 2631,
+      "stars": 2820,
       "starsToday": 329,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "openbq-org/OpenBB": {
       "name": "OpenBB",
       "owner": "openbq-org",
       "url": "https://github.com/openbq-org/OpenBB",
       "description": "Open Data Platform for analysts, quants and AI agents.",
-      "stars": 76571,
+      "stars": 76595,
       "starsToday": 86,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "CloakHQ/CloakBrowser": {
       "name": "CloakBrowser",
       "owner": "CloakHQ",
       "url": "https://github.com/CloakHQ/CloakBrowser",
       "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
-      "stars": 36188,
+      "stars": 36194,
       "starsToday": 165,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
+    },
+    "Anil-matcha/open-skydive": {
+      "name": "open-skydive",
+      "owner": "Anil-matcha",
+      "url": "https://github.com/Anil-matcha/open-skydive",
+      "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+      "stars": 4241,
+      "starsToday": 129,
+      "addedAt": "2026-12-19T21:18:29.760Z",
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "go": {
@@ -13754,7 +13764,7 @@
       "stars": 51889,
       "starsToday": 54,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "1Panel-dev/1Panel": {
       "name": "1Panel",
@@ -14011,10 +14021,10 @@
       "owner": "aquasecurity",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "stars": 41209,
+      "stars": 41212,
       "starsToday": 242,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "dolthub/dolt": {
       "name": "dolt",
@@ -14291,10 +14301,10 @@
       "owner": "vxcontrol",
       "url": "https://github.com/vxcontrol/pentagi",
       "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
-      "stars": 36560,
+      "stars": 36564,
       "starsToday": 76,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "derailed/k9s": {
       "name": "k9s",
@@ -14551,10 +14561,10 @@
       "owner": "QuantumNous",
       "url": "https://github.com/QuantumNous/new-api",
       "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
-      "stars": 53778,
+      "stars": 53783,
       "starsToday": 48,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "navidrome/navidrome": {
       "name": "navidrome",
@@ -15081,10 +15091,10 @@
       "owner": "JuliusBrussee",
       "url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "stars": 127613,
+      "stars": 127649,
       "starsToday": 193,
       "addedAt": "2026-08-13T13:48:41.343Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "0xJacky/nginx-ui": {
       "name": "nginx-ui",
@@ -15231,10 +15241,10 @@
       "owner": "mudler",
       "url": "https://github.com/mudler/LocalAI",
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "stars": 50968,
+      "stars": 50971,
       "starsToday": 27,
       "addedAt": "2026-08-16T13:01:27.083Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "velero-io/velero": {
       "name": "velero",
@@ -15451,10 +15461,10 @@
       "owner": "seaweedfs",
       "url": "https://github.com/seaweedfs/seaweedfs",
       "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
-      "stars": 36682,
+      "stars": 36684,
       "starsToday": 23,
       "addedAt": "2026-08-19T18:53:30.943Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "TencentCloud/CubeSandbox": {
       "name": "CubeSandbox",
@@ -15841,10 +15851,10 @@
       "owner": "Armur-Ai",
       "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "stars": 3736,
+      "stars": 3744,
       "starsToday": 113,
       "addedAt": "2026-08-25T13:11:37.696Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "tulir/whatsmeow": {
       "name": "whatsmeow",
@@ -16191,10 +16201,10 @@
       "owner": "go-vikunja",
       "url": "https://github.com/go-vikunja/vikunja",
       "description": "The task manager you actually own.",
-      "stars": 6398,
+      "stars": 6400,
       "starsToday": 13,
       "addedAt": "2026-08-30T11:55:10.808Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "yorukot/superfile": {
       "name": "superfile",
@@ -16941,10 +16951,10 @@
       "owner": "dagger",
       "url": "https://github.com/dagger/dagger",
       "description": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
-      "stars": 16710,
+      "stars": 16714,
       "starsToday": 2,
       "addedAt": "2026-09-20T10:40:34.451Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "screego/server": {
       "name": "server",
@@ -17671,10 +17681,10 @@
       "owner": "gofiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
-      "stars": 41104,
+      "stars": 41110,
       "starsToday": 20,
       "addedAt": "2026-10-19T13:16:52.020Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "simulot/immich-go": {
       "name": "immich-go",
@@ -17781,10 +17791,10 @@
       "owner": "betterleaks",
       "url": "https://github.com/betterleaks/betterleaks",
       "description": "Find leaked secrets everywhere.",
-      "stars": 3572,
+      "stars": 3581,
       "starsToday": 128,
       "addedAt": "2026-10-31T12:30:17.561Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "IceWhaleTech/CasaOS": {
       "name": "CasaOS",
@@ -17971,10 +17981,10 @@
       "owner": "woodpecker-ci",
       "url": "https://github.com/woodpecker-ci/woodpecker",
       "description": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.",
-      "stars": 8423,
+      "stars": 8424,
       "starsToday": 7,
       "addedAt": "2026-11-08T13:25:33.188Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "k0sproject/k0s": {
       "name": "k0s",
@@ -18081,10 +18091,10 @@
       "owner": "HuskerMinion",
       "url": "https://github.com/HuskerMinion/techo5",
       "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "stars": 1264,
+      "stars": 1275,
       "starsToday": 42,
       "addedAt": "2026-11-15T18:51:13.154Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "gravitational/teleport": {
       "name": "teleport",
@@ -18114,17 +18124,17 @@
       "stars": 2367,
       "starsToday": 9,
       "addedAt": "2026-11-15T18:51:13.154Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "meshery/meshery": {
       "name": "meshery",
       "owner": "meshery",
       "url": "https://github.com/meshery/meshery",
       "description": "Meshery, the cloud native manager",
-      "stars": 12560,
+      "stars": 12561,
       "starsToday": 17,
       "addedAt": "2026-11-15T18:51:13.154Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "gnacho/netpulse": {
       "name": "netpulse",
@@ -18341,10 +18351,10 @@
       "owner": "yetone",
       "url": "https://github.com/yetone/magpie",
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "stars": 50450,
+      "stars": 50478,
       "starsToday": 274,
       "addedAt": "2026-12-11T15:07:04.996Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "HelixDB/helix-foundry": {
       "name": "helix-foundry",
@@ -18521,10 +18531,10 @@
       "owner": "skydive-project",
       "url": "https://github.com/skydive-project/skydive",
       "description": "An open source real-time network topology and protocols analyzer",
-      "stars": 3120,
+      "stars": 3123,
       "starsToday": 33,
       "addedAt": "2026-12-18T12:46:12.024Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "getopenpost/openpost": {
       "name": "openpost",
@@ -18541,30 +18551,30 @@
       "owner": "agentscope-ai",
       "url": "https://github.com/agentscope-ai/AgentTeams",
       "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
-      "stars": 6370,
+      "stars": 6372,
       "starsToday": 14,
       "addedAt": "2026-12-18T12:46:12.024Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "krishnassh/gophertube": {
       "name": "gophertube",
       "owner": "krishnassh",
       "url": "https://github.com/krishnassh/gophertube",
       "description": "A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.",
-      "stars": 1016,
+      "stars": 1018,
       "starsToday": 117,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "eugenioenko/ttt": {
       "name": "ttt",
       "owner": "eugenioenko",
       "url": "https://github.com/eugenioenko/ttt",
       "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
-      "stars": 1410,
+      "stars": 1414,
       "starsToday": 13,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "chu0119/Pojun": {
       "name": "Pojun",
@@ -18574,7 +18584,7 @@
       "stars": 915,
       "starsToday": 6,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "rust": {
@@ -19283,10 +19293,10 @@
       "owner": "cube-js",
       "url": "https://github.com/cube-js/cube",
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
-      "stars": 21598,
+      "stars": 21613,
       "starsToday": 113,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "pimalaya/himalaya": {
       "name": "himalaya",
@@ -19603,10 +19613,10 @@
       "owner": "GyulyVGC",
       "url": "https://github.com/GyulyVGC/sniffnet",
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "stars": 44038,
+      "stars": 44048,
       "starsToday": 42,
       "addedAt": "2026-08-10T13:44:41.249Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "mufeedvh/code2prompt": {
       "name": "code2prompt",
@@ -21376,7 +21386,7 @@
       "stars": 11437,
       "starsToday": 14,
       "addedAt": "2026-09-22T11:39:23.434Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "acsandmann/rift": {
       "name": "rift",
@@ -22033,10 +22043,10 @@
       "owner": "fastrepl",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 10942,
+      "stars": 11033,
       "starsToday": 598,
       "addedAt": "2026-10-31T12:30:17.561Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "vercel-labs/agent-desktop": {
       "name": "agent-desktop",
@@ -22413,20 +22423,20 @@
       "owner": "ardia-browser",
       "url": "https://github.com/ardia-browser/ardia",
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "stars": 4874,
+      "stars": 4903,
       "starsToday": 122,
       "addedAt": "2026-12-16T21:04:14.013Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "degenview/degenview": {
       "name": "degenview",
       "owner": "degenview",
       "url": "https://github.com/degenview/degenview",
       "description": "Open-source TradingView alternative with Pine Script & MT5 support",
-      "stars": 553,
+      "stars": 559,
       "starsToday": 50,
       "addedAt": "2026-12-17T13:06:09.026Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "storytold/pdfcraft": {
       "name": "pdfcraft",
@@ -22443,10 +22453,10 @@
       "owner": "FortoGraphy",
       "url": "https://github.com/FortoGraphy/prism-download-manager",
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
-      "stars": 5833,
+      "stars": 5867,
       "starsToday": 236,
       "addedAt": "2026-12-17T13:06:09.026Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "grapedjuice/ytm-rs": {
       "name": "ytm-rs",
@@ -22463,20 +22473,20 @@
       "owner": "longbridge",
       "url": "https://github.com/longbridge/nsh",
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "stars": 5185,
+      "stars": 5198,
       "starsToday": 124,
       "addedAt": "2026-12-18T12:46:12.024Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "anomalyco/opencode": {
       "name": "opencode",
       "owner": "anomalyco",
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
-      "stars": 234451,
+      "stars": 234502,
       "starsToday": 337,
       "addedAt": "2026-12-18T12:46:12.024Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "peetzweg/opendisplay": {
       "name": "opendisplay",
@@ -22625,10 +22635,10 @@
       "owner": "bazelbuild",
       "url": "https://github.com/bazelbuild/bazel",
       "description": "a fast, scalable, multi-language and extensible build system",
-      "stars": 26223,
+      "stars": 26224,
       "starsToday": 8,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ModinMobileSTS/Sts2MobileLauncher": {
       "name": "Sts2MobileLauncher",
@@ -22648,7 +22658,7 @@
       "stars": 24303,
       "starsToday": 8,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "apache/maven": {
       "name": "maven",
@@ -22858,7 +22868,7 @@
       "stars": 5582,
       "starsToday": 4,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "trinodb/trino": {
       "name": "trino",
@@ -22975,10 +22985,10 @@
       "owner": "spring-projects",
       "url": "https://github.com/spring-projects/spring-boot",
       "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
-      "stars": 82007,
+      "stars": 82014,
       "starsToday": 20,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "netty/netty": {
       "name": "netty",
@@ -23225,10 +23235,10 @@
       "owner": "keycloak",
       "url": "https://github.com/keycloak/keycloak",
       "description": "Open Source Identity and Access Management For Modern Applications and Services",
-      "stars": 38456,
+      "stars": 38458,
       "starsToday": 14,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "spring-projects/spring-ai": {
       "name": "spring-ai",
@@ -23355,10 +23365,10 @@
       "owner": "jeecgboot",
       "url": "https://github.com/jeecgboot/JeecgBoot",
       "description": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
-      "stars": 48839,
+      "stars": 48841,
       "starsToday": 12,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "kdn251/interviews": {
       "name": "interviews",
@@ -23765,10 +23775,10 @@
       "owner": "DependencyTrack",
       "url": "https://github.com/DependencyTrack/dependency-track",
       "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
-      "stars": 4637,
+      "stars": 4640,
       "starsToday": 3,
       "addedAt": "2026-08-13T13:48:41.343Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "apache/nifi": {
       "name": "nifi",
@@ -24105,10 +24115,10 @@
       "owner": "halo-dev",
       "url": "https://github.com/halo-dev/halo",
       "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
-      "stars": 40745,
+      "stars": 40750,
       "starsToday": 20,
       "addedAt": "2026-08-22T18:49:18.040Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "SuperMonster003/AutoJs6": {
       "name": "AutoJs6",
@@ -24188,7 +24198,7 @@
       "stars": 11250,
       "starsToday": 14,
       "addedAt": "2026-08-23T13:02:00.250Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "NextAlone/Nagram": {
       "name": "Nagram",
@@ -24205,10 +24215,10 @@
       "owner": "cryptomator",
       "url": "https://github.com/cryptomator/cryptomator",
       "description": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
-      "stars": 16730,
+      "stars": 16732,
       "starsToday": 16,
       "addedAt": "2026-08-24T13:13:07.036Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "xandergos/terrain-diffusion-mc": {
       "name": "terrain-diffusion-mc",
@@ -24985,10 +24995,10 @@
       "owner": "aleixrodriala",
       "url": "https://github.com/aleixrodriala/newtube",
       "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
-      "stars": 1259,
+      "stars": 1262,
       "starsToday": 11,
       "addedAt": "2026-10-02T12:35:52.663Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "bisq-network/bisq": {
       "name": "bisq",
@@ -25505,10 +25515,10 @@
       "owner": "open-metadata",
       "url": "https://github.com/open-metadata/OpenMetadata",
       "description": "The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
-      "stars": 16120,
+      "stars": 16119,
       "starsToday": 16,
       "addedAt": "2026-12-10T22:44:41.531Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "KyleBeep/Legacy-Connector": {
       "name": "Legacy-Connector",
@@ -25545,10 +25555,10 @@
       "owner": "hxreborn",
       "url": "https://github.com/hxreborn/morphe-patches",
       "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
-      "stars": 789,
+      "stars": 791,
       "starsToday": 59,
       "addedAt": "2026-12-14T14:06:01.754Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "exteraSquad/exteraGram": {
       "name": "exteraGram",
@@ -25655,10 +25665,10 @@
       "owner": "unitycatalog",
       "url": "https://github.com/unitycatalog/unitycatalog",
       "description": "Open, Multi-modal Catalog for Data & AI",
-      "stars": 4199,
+      "stars": 4213,
       "starsToday": 383,
       "addedAt": "2026-12-17T13:06:09.026Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "yashoncode/meetube": {
       "name": "meetube",
@@ -25678,27 +25688,27 @@
       "stars": 6703,
       "starsToday": 23,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "tlaplus/tlaplus": {
       "name": "tlaplus",
       "owner": "tlaplus",
       "url": "https://github.com/tlaplus/tlaplus",
       "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
-      "stars": 3457,
+      "stars": 3461,
       "starsToday": 23,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "google/adk-java": {
       "name": "adk-java",
       "owner": "google",
       "url": "https://github.com/google/adk-java",
       "description": "An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
-      "stars": 1813,
+      "stars": 1814,
       "starsToday": 1,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ClickHouse/clickhouse-java": {
       "name": "clickhouse-java",
@@ -25708,7 +25718,7 @@
       "stars": 1639,
       "starsToday": 0,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "c": {
@@ -25727,10 +25737,10 @@
       "owner": "antirez",
       "url": "https://github.com/antirez/ds4",
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "stars": 24798,
-      "starsToday": 75,
+      "stars": 24830,
+      "starsToday": 95,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "tr4m0ryp/tr4mpass": {
       "name": "tr4mpass",
@@ -25987,10 +25997,10 @@
       "owner": "systemd",
       "url": "https://github.com/systemd/systemd",
       "description": "The systemd System and Service Manager",
-      "stars": 17139,
+      "stars": 17142,
       "starsToday": 5,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "microsoft/mimalloc": {
       "name": "mimalloc",
@@ -26007,10 +26017,10 @@
       "owner": "openssl",
       "url": "https://github.com/openssl/openssl",
       "description": "General purpose TLS and crypto library",
-      "stars": 31746,
+      "stars": 31748,
       "starsToday": 6,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "microsoft/PowerToys": {
       "name": "PowerToys",
@@ -26130,7 +26140,7 @@
       "stars": 42015,
       "starsToday": 90,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "lz4/lz4": {
       "name": "lz4",
@@ -26407,10 +26417,10 @@
       "owner": "DeusData",
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
-      "stars": 50175,
+      "stars": 50178,
       "starsToday": 40,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "zmkfirmware/zmk": {
       "name": "zmk",
@@ -26567,10 +26577,10 @@
       "owner": "valkey-io",
       "url": "https://github.com/valkey-io/valkey",
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
-      "stars": 28086,
+      "stars": 28088,
       "starsToday": 8,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ImageMagick/ImageMagick": {
       "name": "ImageMagick",
@@ -26607,10 +26617,10 @@
       "owner": "openwrt",
       "url": "https://github.com/openwrt/openwrt",
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
-      "stars": 29722,
+      "stars": 29726,
       "starsToday": 15,
       "addedAt": "2026-08-09T13:15:49.422Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "86Box/86Box": {
       "name": "86Box",
@@ -28547,10 +28557,10 @@
       "owner": "KernelSU-Next",
       "url": "https://github.com/KernelSU-Next/KernelSU-Next",
       "description": "An advanced Kernel based root solution for Android",
-      "stars": 5264,
+      "stars": 5266,
       "starsToday": 20,
       "addedAt": "2026-10-15T11:29:47.382Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rizinorg/rizin": {
       "name": "rizin",
@@ -28647,10 +28657,10 @@
       "owner": "meta",
       "url": "https://github.com/meta/zstd",
       "description": "Zstandard - Fast real-time compression algorithm",
-      "stars": 28527,
+      "stars": 28528,
       "starsToday": 6,
       "addedAt": "2026-10-30T12:56:31.493Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Serial-Studio/Serial-Studio": {
       "name": "Serial-Studio",
@@ -28797,10 +28807,10 @@
       "owner": "ESPARGOS",
       "url": "https://github.com/ESPARGOS/esp-sdr",
       "description": "ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios",
-      "stars": 1618,
+      "stars": 1627,
       "starsToday": 78,
       "addedAt": "2026-11-28T20:02:59.902Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "facebookincubator/muse-gadget-sdk": {
       "name": "muse-gadget-sdk",
@@ -29017,10 +29027,10 @@
       "owner": "PureDarwin",
       "url": "https://github.com/PureDarwin/PureDarwin",
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
-      "stars": 3411,
+      "stars": 3423,
       "starsToday": 41,
       "addedAt": "2026-12-15T13:56:31.986Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "openucx/ucx": {
       "name": "ucx",
@@ -29037,10 +29047,10 @@
       "owner": "VirtualBox",
       "url": "https://github.com/VirtualBox/virtualbox",
       "description": "Source code for Oracle VirtualBox",
-      "stars": 1701,
-      "starsToday": 43,
+      "stars": 1704,
+      "starsToday": 33,
       "addedAt": "2026-12-17T13:06:09.026Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "wasm-micro-runtime/wasm-micro-runtime": {
       "name": "wasm-micro-runtime",
@@ -29068,9 +29078,9 @@
       "url": "https://github.com/MacsInSpace/mib-cluster-map",
       "description": "Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.",
       "stars": 436,
-      "starsToday": 31,
+      "starsToday": 9,
       "addedAt": "2026-12-18T12:46:12.024Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "c++": {
@@ -29519,10 +29529,10 @@
       "owner": "react",
       "url": "https://github.com/react/react-native",
       "description": "A framework for building native applications using React",
-      "stars": 127168,
+      "stars": 127170,
       "starsToday": 9,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "deepseek-ai/FlashMLA": {
       "name": "FlashMLA",
@@ -29729,10 +29739,10 @@
       "owner": "tensorflow",
       "url": "https://github.com/tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
-      "stars": 200265,
+      "stars": 200269,
       "starsToday": 42,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Fincept-Corporation/FinceptTerminal": {
       "name": "FinceptTerminal",
@@ -29819,10 +29829,10 @@
       "owner": "electron",
       "url": "https://github.com/electron/electron",
       "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-      "stars": 124416,
+      "stars": 124418,
       "starsToday": 14,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "zeek/zeek": {
       "name": "zeek",
@@ -29912,7 +29922,7 @@
       "stars": 13901,
       "starsToday": 9,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "deskflow/deskflow": {
       "name": "deskflow",
@@ -29982,7 +29992,7 @@
       "stars": 77544,
       "starsToday": 22,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "throneproj/Throne": {
       "name": "Throne",
@@ -30029,10 +30039,10 @@
       "owner": "MrNeRF",
       "url": "https://github.com/MrNeRF/LichtFeld-Studio",
       "description": "Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.",
-      "stars": 4191,
+      "stars": 4192,
       "starsToday": 24,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "BruceDevices/firmware": {
       "name": "firmware",
@@ -30079,10 +30089,10 @@
       "owner": "google-ai-edge",
       "url": "https://github.com/google-ai-edge/LiteRT",
       "description": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
-      "stars": 3745,
+      "stars": 3748,
       "starsToday": 21,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "bambulab/BambuStudio": {
       "name": "BambuStudio",
@@ -30179,10 +30189,10 @@
       "owner": "audacity",
       "url": "https://github.com/audacity/audacity",
       "description": "Audio Editor",
-      "stars": 19382,
+      "stars": 19381,
       "starsToday": 18,
       "addedAt": "2026-08-09T13:15:49.422Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "UE4SS-RE/RE-UE4SS": {
       "name": "RE-UE4SS",
@@ -30669,10 +30679,10 @@
       "owner": "deepseek-ai",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 10877,
+      "stars": 10885,
       "starsToday": 191,
       "addedAt": "2026-08-15T12:59:08.870Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "WerWolv/ImHex": {
       "name": "ImHex",
@@ -31059,10 +31069,10 @@
       "owner": "project-chip",
       "url": "https://github.com/project-chip/connectedhomeip",
       "description": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
-      "stars": 9043,
+      "stars": 9044,
       "starsToday": 7,
       "addedAt": "2026-08-22T01:50:29.710Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "charlie12345/ROCmFPX": {
       "name": "ROCmFPX",
@@ -31119,10 +31129,10 @@
       "owner": "assimp",
       "url": "https://github.com/assimp/assimp",
       "description": "The official Open-Asset-Importer-Library Repository. Loads 40+ 3D-file-formats into one unified and clean data structure.",
-      "stars": 13397,
+      "stars": 13398,
       "starsToday": 3,
       "addedAt": "2026-08-23T13:02:00.250Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Alexays/Waybar": {
       "name": "Waybar",
@@ -31259,10 +31269,10 @@
       "owner": "opentoonz",
       "url": "https://github.com/opentoonz/opentoonz",
       "description": "OpenToonz - An open-source full-featured 2D animation creation software",
-      "stars": 8546,
+      "stars": 8547,
       "starsToday": 18,
       "addedAt": "2026-08-27T22:16:14.871Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "dragonflydb/dragonfly": {
       "name": "dragonfly",
@@ -31512,7 +31522,7 @@
       "stars": 2974,
       "starsToday": 23,
       "addedAt": "2026-09-03T11:15:08.244Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "google/benchmark": {
       "name": "benchmark",
@@ -31709,10 +31719,10 @@
       "owner": "apple",
       "url": "https://github.com/apple/foundationdb",
       "description": "FoundationDB - the open source, distributed, transactional key-value store",
-      "stars": 16943,
+      "stars": 16944,
       "starsToday": 5,
       "addedAt": "2026-09-08T11:19:55.080Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Open-Cascade-SAS/OCCT": {
       "name": "OCCT",
@@ -32922,7 +32932,7 @@
       "stars": 647,
       "starsToday": 22,
       "addedAt": "2026-11-09T22:21:59.753Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "melonDS-emu/melonDS": {
       "name": "melonDS",
@@ -33229,10 +33239,10 @@
       "owner": "mw00",
       "url": "https://github.com/mw00/project-maya",
       "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
-      "stars": 4261,
+      "stars": 4266,
       "starsToday": 49,
       "addedAt": "2026-12-14T14:06:01.754Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "nyosegawa/speech.cpp": {
       "name": "speech.cpp",
@@ -33309,20 +33319,20 @@
       "owner": "elalish",
       "url": "https://github.com/elalish/manifold",
       "description": "Geometry library for topological robustness",
-      "stars": 2515,
+      "stars": 2516,
       "starsToday": 5,
       "addedAt": "2026-12-18T12:46:12.024Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Inginnng/EditHere": {
       "name": "EditHere",
       "owner": "Inginnng",
       "url": "https://github.com/Inginnng/EditHere",
       "description": "EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。",
-      "stars": 2196,
+      "stars": 2198,
       "starsToday": 32,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "c#": {
@@ -33341,10 +33351,10 @@
       "owner": "k1tbyte",
       "url": "https://github.com/k1tbyte/Wand-Enhancer",
       "description": "Advanced UX and interoperability extension for Wand (WeMod) app",
-      "stars": 33749,
+      "stars": 33753,
       "starsToday": 37,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Jackett/Jackett": {
       "name": "Jackett",
@@ -33431,10 +33441,10 @@
       "owner": "jellyfin",
       "url": "https://github.com/jellyfin/jellyfin",
       "description": "The Free Software Media System - Server Backend & API",
-      "stars": 60692,
+      "stars": 60703,
       "starsToday": 50,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "iOfficeAI/OfficeCLI": {
       "name": "OfficeCLI",
@@ -33511,10 +33521,10 @@
       "owner": "babalae",
       "url": "https://github.com/babalae/better-genshin-impact",
       "description": "📦BetterGI · 更好的原神 - 自动拾取 | 自动剧情 | 全自动钓鱼(AI) | 全自动七圣召唤 | 自动伐木 | 自动刷本 | 自动采集/挖矿/锄地 | 一条龙 | 全连音游 | 自动烹饪 | 桌面分身 - UI Automation Testing Tools For Genshin Impact",
-      "stars": 18943,
+      "stars": 18950,
       "starsToday": 44,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "lostindark/DriverStoreExplorer": {
       "name": "DriverStoreExplorer",
@@ -33531,10 +33541,10 @@
       "owner": "dotnet",
       "url": "https://github.com/dotnet/skills",
       "description": "Repository for skills to assist AI coding agents with .NET and C#",
-      "stars": 6593,
+      "stars": 6592,
       "starsToday": 4,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "zhongkaifu/TensorSharp": {
       "name": "TensorSharp",
@@ -33804,7 +33814,7 @@
       "stars": 577,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "microsoft/mcp": {
       "name": "mcp",
@@ -33901,10 +33911,10 @@
       "owner": "AvaloniaUI",
       "url": "https://github.com/AvaloniaUI/Avalonia",
       "description": "Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI",
-      "stars": 31962,
+      "stars": 31963,
       "starsToday": 6,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "MonoGame/MonoGame": {
       "name": "MonoGame",
@@ -34141,10 +34151,10 @@
       "owner": "gibbed",
       "url": "https://github.com/gibbed/SteamAchievementManager",
       "description": "A manager for game achievements in Steam.",
-      "stars": 9610,
+      "stars": 9613,
       "starsToday": 7,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Goob-Station/Goob-Station": {
       "name": "Goob-Station",
@@ -34401,10 +34411,10 @@
       "owner": "QuantConnect",
       "url": "https://github.com/QuantConnect/Lean",
       "description": "Lean Algorithmic Trading Engine by QuantConnect (Python, C#)",
-      "stars": 23093,
+      "stars": 23099,
       "starsToday": 20,
       "addedAt": "2026-08-12T13:47:42.384Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "SakiRinn/LiveCaptions-Translator": {
       "name": "LiveCaptions-Translator",
@@ -34531,10 +34541,10 @@
       "owner": "NickvisionApps",
       "url": "https://github.com/NickvisionApps/Parabolic",
       "description": "Download web video and audio",
-      "stars": 7994,
+      "stars": 7997,
       "starsToday": 10,
       "addedAt": "2026-08-14T13:43:12.990Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "jasontaylordev/CleanArchitecture": {
       "name": "CleanArchitecture",
@@ -34831,10 +34841,10 @@
       "owner": "DevToys-app",
       "url": "https://github.com/DevToys-app/DevToys",
       "description": "A Swiss Army knife for developers.",
-      "stars": 32414,
+      "stars": 32413,
       "starsToday": 4,
       "addedAt": "2026-08-22T18:49:18.040Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "NickeManarin/ScreenToGif": {
       "name": "ScreenToGif",
@@ -35041,20 +35051,20 @@
       "owner": "microsoft",
       "url": "https://github.com/microsoft/WinUI-Gallery",
       "description": "This app demonstrates the controls available in WinUI and the Fluent Design System.",
-      "stars": 3794,
+      "stars": 3795,
       "starsToday": 3,
       "addedAt": "2026-09-01T11:39:56.897Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "stride3d/stride": {
       "name": "stride",
       "owner": "stride3d",
       "url": "https://github.com/stride3d/stride",
       "description": "Stride (formerly Xenko), a free and open-source cross-platform C# game engine.",
-      "stars": 8013,
+      "stars": 8014,
       "starsToday": 4,
       "addedAt": "2026-09-03T11:15:08.244Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "openclaw/openclaw-windows-node": {
       "name": "openclaw-windows-node",
@@ -35331,10 +35341,10 @@
       "owner": "PCL-Community",
       "url": "https://github.com/PCL-Community/PCL-CE",
       "description": "PCL 社区版 由社区开发者维护与管理",
-      "stars": 5301,
+      "stars": 5302,
       "starsToday": 6,
       "addedAt": "2026-09-14T12:48:20.825Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "elsa-workflows/elsa-core": {
       "name": "elsa-core",
@@ -35521,10 +35531,10 @@
       "owner": "RayrenSX",
       "url": "https://github.com/RayrenSX/iPhoneMirror",
       "description": "Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, OBS output, and a standalone driver manager.",
-      "stars": 2687,
+      "stars": 2691,
       "starsToday": 29,
       "addedAt": "2026-09-23T11:37:37.988Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "tgeorgiadis/quiver-launcher": {
       "name": "quiver-launcher",
@@ -35641,10 +35651,10 @@
       "owner": "srwi",
       "url": "https://github.com/srwi/EverythingToolbar",
       "description": "Everything integration for the Windows taskbar.",
-      "stars": 15273,
+      "stars": 15274,
       "starsToday": 7,
       "addedAt": "2026-09-28T13:56:04.265Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "MikuLeaks/MikuSB": {
       "name": "MikuSB",
@@ -36171,10 +36181,10 @@
       "owner": "VlcekM",
       "url": "https://github.com/VlcekM/MeitouClient",
       "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
-      "stars": 406,
+      "stars": 419,
       "starsToday": 35,
       "addedAt": "2026-12-07T08:13:12.885Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "1848639272/AzurAssistant": {
       "name": "AzurAssistant",
@@ -36331,10 +36341,10 @@
       "owner": "Zaneris",
       "url": "https://github.com/Zaneris/passenger",
       "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "stars": 2342,
+      "stars": 2354,
       "starsToday": 54,
       "addedAt": "2026-12-16T21:04:14.013Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Facepunch/sbox-mounts": {
       "name": "sbox-mounts",
@@ -36351,10 +36361,10 @@
       "owner": "Fable2Recomp",
       "url": "https://github.com/Fable2Recomp/Fable-Return-to-Albion",
       "description": "A Fable 2 & 3 Remake",
-      "stars": 744,
+      "stars": 749,
       "starsToday": 8,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "ruby": {
@@ -36383,10 +36393,10 @@
       "owner": "gitlabhq",
       "url": "https://github.com/gitlabhq/gitlabhq",
       "description": "GitLab CE Mirror | Please open new issues in our issue tracker on GitLab.com",
-      "stars": 24538,
-      "starsToday": 0,
+      "stars": 24539,
+      "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rubocop/rubocop": {
       "name": "rubocop",
@@ -36403,10 +36413,10 @@
       "owner": "rails",
       "url": "https://github.com/rails/rails",
       "description": "Ruby on Rails",
-      "stars": 59140,
-      "starsToday": 24,
+      "stars": 59141,
+      "starsToday": 21,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rails/solid_queue": {
       "name": "solid_queue",
@@ -36424,9 +36434,9 @@
       "url": "https://github.com/ruby/ruby",
       "description": "The Ruby Programming Language",
       "stars": 23911,
-      "starsToday": 4,
+      "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Homebrew/brew": {
       "name": "brew",
@@ -36526,7 +36536,7 @@
       "stars": 10325,
       "starsToday": 10,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "graphiti-api/graphiti": {
       "name": "graphiti",
@@ -36543,10 +36553,10 @@
       "owner": "jekyll",
       "url": "https://github.com/jekyll/jekyll",
       "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
-      "stars": 51844,
+      "stars": 51842,
       "starsToday": 8,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Freika/dawarich": {
       "name": "dawarich",
@@ -36563,10 +36573,10 @@
       "owner": "Homebrew",
       "url": "https://github.com/Homebrew/homebrew-core",
       "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
-      "stars": 15729,
+      "stars": 15730,
       "starsToday": 0,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "github-linguist/linguist": {
       "name": "linguist",
@@ -36583,10 +36593,10 @@
       "owner": "rapid7",
       "url": "https://github.com/rapid7/metasploit-framework",
       "description": "Metasploit Framework",
-      "stars": 39849,
+      "stars": 39850,
       "starsToday": 10,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "decidim/decidim": {
       "name": "decidim",
@@ -36604,19 +36614,19 @@
       "url": "https://github.com/Homebrew/homebrew-cask",
       "description": "🍻 Default casks (upstream binary packages) for the package manager for everywhere",
       "stars": 22352,
-      "starsToday": 2,
+      "starsToday": 1,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "opf/openproject": {
       "name": "openproject",
       "owner": "opf",
       "url": "https://github.com/opf/openproject",
       "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
-      "stars": 18440,
+      "stars": 18446,
       "starsToday": 21,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "spree/spree": {
       "name": "spree",
@@ -36624,9 +36634,9 @@
       "url": "https://github.com/spree/spree",
       "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
       "stars": 15896,
-      "starsToday": 1,
+      "starsToday": 0,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "hackclub/hcb": {
       "name": "hcb",
@@ -36706,7 +36716,7 @@
       "stars": 420,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "puma/puma": {
       "name": "puma",
@@ -36734,19 +36744,19 @@
       "url": "https://github.com/forem/forem",
       "description": "For empowering community 🌱",
       "stars": 22853,
-      "starsToday": 0,
+      "starsToday": 3,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "mastodon/mastodon": {
       "name": "mastodon",
       "owner": "mastodon",
       "url": "https://github.com/mastodon/mastodon",
       "description": "Your self-hosted, globally interconnected microblogging community",
-      "stars": 50748,
+      "stars": 50751,
       "starsToday": 27,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ytti/oxidized": {
       "name": "oxidized",
@@ -37103,10 +37113,10 @@
       "owner": "endoflife-date",
       "url": "https://github.com/endoflife-date/endoflife.date",
       "description": "Informative site with EoL dates of everything",
-      "stars": 3485,
-      "starsToday": 0,
+      "stars": 3486,
+      "starsToday": 1,
       "addedAt": "2026-08-11T13:43:07.882Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rpush/rpush": {
       "name": "rpush",
@@ -37123,10 +37133,10 @@
       "owner": "basecamp",
       "url": "https://github.com/basecamp/kamal",
       "description": "Deploy web apps anywhere.",
-      "stars": 14818,
+      "stars": 14819,
       "starsToday": 0,
       "addedAt": "2026-08-12T13:47:42.384Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "dependabot/demo": {
       "name": "demo",
@@ -37216,7 +37226,7 @@
       "stars": 88,
       "starsToday": 0,
       "addedAt": "2026-08-17T13:05:46.308Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "otwcode/otwarchive": {
       "name": "otwarchive",
@@ -37476,7 +37486,7 @@
       "stars": 5193,
       "starsToday": 0,
       "addedAt": "2026-09-13T11:53:07.437Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "samg/timetrap": {
       "name": "timetrap",
@@ -37966,7 +37976,7 @@
       "stars": 9910,
       "starsToday": 3,
       "addedAt": "2026-12-16T21:04:14.013Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ManageIQ/manageiq-ui-classic": {
       "name": "manageiq-ui-classic",
@@ -37976,7 +37986,7 @@
       "stars": 54,
       "starsToday": 0,
       "addedAt": "2026-12-16T21:04:14.013Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "elanthia-online/dr-scripts": {
       "name": "dr-scripts",
@@ -37996,7 +38006,7 @@
       "stars": 605,
       "starsToday": 0,
       "addedAt": "2026-12-16T21:04:14.013Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "agama-project/agama": {
       "name": "agama",
@@ -38026,7 +38036,7 @@
       "stars": 3457,
       "starsToday": 0,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "php": {
@@ -39235,10 +39245,10 @@
       "owner": "doctrine",
       "url": "https://github.com/doctrine/dbal",
       "description": "Doctrine Database Abstraction Layer",
-      "stars": 9699,
+      "stars": 9700,
       "starsToday": 0,
       "addedAt": "2026-08-20T13:11:38.601Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rectorphp/rector": {
       "name": "rector",
@@ -39958,7 +39968,7 @@
       "stars": 561,
       "starsToday": 1,
       "addedAt": "2026-10-28T12:55:15.577Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "mpdf/mpdf": {
       "name": "mpdf",
@@ -40440,7 +40450,7 @@
       "stars": 1654,
       "starsToday": 23,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Ranchero-Software/NetNewsWire": {
       "name": "NetNewsWire",
@@ -41317,10 +41327,10 @@
       "owner": "seemoo-lab",
       "url": "https://github.com/seemoo-lab/openhaystack",
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "stars": 14832,
+      "stars": 14902,
       "starsToday": 189,
       "addedAt": "2026-08-17T13:05:46.308Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "altstoreio/AltStore": {
       "name": "AltStore",
@@ -41447,10 +41457,10 @@
       "owner": "ronitsingh10",
       "url": "https://github.com/ronitsingh10/FineTune",
       "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
-      "stars": 10526,
+      "stars": 10528,
       "starsToday": 4,
       "addedAt": "2026-08-22T01:50:29.710Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "mrkai77/Loop": {
       "name": "Loop",
@@ -41597,10 +41607,10 @@
       "owner": "abue-ammar",
       "url": "https://github.com/abue-ammar/tinycast",
       "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
-      "stars": 10603,
+      "stars": 10607,
       "starsToday": 17,
       "addedAt": "2026-08-31T13:51:43.562Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Nanako0129/TokenBar": {
       "name": "TokenBar",
@@ -42737,10 +42747,10 @@
       "owner": "onehumanbeing",
       "url": "https://github.com/onehumanbeing/esp32-iphone-agent",
       "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
-      "stars": 6282,
+      "stars": 6284,
       "starsToday": 26,
       "addedAt": "2026-12-12T09:34:43.788Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Mak5er/AirCard-iOS": {
       "name": "AirCard-iOS",
@@ -42849,10 +42859,10 @@
       "owner": "thejaustin",
       "url": "https://github.com/thejaustin/ShizukuPlus",
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
-      "stars": 2203,
+      "stars": 2205,
       "starsToday": 14,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "aniyomiorg/aniyomi": {
       "name": "aniyomi",
@@ -43069,10 +43079,10 @@
       "owner": "Luoyacheng",
       "url": "https://github.com/Luoyacheng/legado-E",
       "description": "阅读Sigma是legado的继承，保持开源免费，延续开源精神。",
-      "stars": 3322,
+      "stars": 3323,
       "starsToday": 10,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "JingMatrix/Vector": {
       "name": "Vector",
@@ -43129,10 +43139,10 @@
       "owner": "gkd-kit",
       "url": "https://github.com/gkd-kit/gkd",
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
-      "stars": 46595,
+      "stars": 46603,
       "starsToday": 42,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "AAswordman/Operit": {
       "name": "Operit",
@@ -43959,10 +43969,10 @@
       "owner": "keiyoushi",
       "url": "https://github.com/keiyoushi/extensions-source",
       "description": "Source code of extensions in https://github.com/keiyoushi/extensions",
-      "stars": 4996,
+      "stars": 4998,
       "starsToday": 2,
       "addedAt": "2026-08-16T13:01:27.083Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "yuzono/tachiyomi-extensions": {
       "name": "tachiyomi-extensions",
@@ -44082,7 +44092,7 @@
       "stars": 4949,
       "starsToday": 9,
       "addedAt": "2026-08-19T18:53:30.943Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "z-huang/InnerTune": {
       "name": "InnerTune",
@@ -45219,10 +45229,10 @@
       "owner": "subhra74",
       "url": "https://github.com/subhra74/xdm",
       "description": "Fast, reliable download accelerator and video downloader since 2013",
-      "stars": 9328,
+      "stars": 9332,
       "starsToday": 72,
       "addedAt": "2026-10-25T11:30:30.520Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Mahmud0808/TeleDrive": {
       "name": "TeleDrive",
@@ -45569,10 +45579,10 @@
       "owner": "rushiranpise",
       "url": "https://github.com/rushiranpise/Shizuku-Next",
       "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
-      "stars": 3993,
-      "starsToday": 56,
+      "stars": 4002,
+      "starsToday": 77,
       "addedAt": "2026-12-08T18:27:22.648Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Mangi-11/Eta": {
       "name": "Eta",
@@ -45652,17 +45662,17 @@
       "stars": 584,
       "starsToday": 29,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rafaelvcaetano/melonDS-android": {
       "name": "melonDS-android",
       "owner": "rafaelvcaetano",
       "url": "https://github.com/rafaelvcaetano/melonDS-android",
       "description": "Android port of melonDS",
-      "stars": 1830,
+      "stars": 1832,
       "starsToday": 6,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "open-telemetry/opentelemetry-kotlin": {
       "name": "opentelemetry-kotlin",
@@ -45672,7 +45682,7 @@
       "stars": 165,
       "starsToday": 1,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "shell": {
@@ -45721,10 +45731,10 @@
       "owner": "bin456789",
       "url": "https://github.com/bin456789/reinstall",
       "description": "一键DD/重装脚本 (One-click reinstall OS on VPS)",
-      "stars": 14543,
+      "stars": 14544,
       "starsToday": 25,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "jqssun/android-titanium-browser": {
       "name": "android-titanium-browser",
@@ -45841,10 +45851,10 @@
       "owner": "obra",
       "url": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 340785,
+      "stars": 340861,
       "starsToday": 596,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "themactep/thingino-firmware": {
       "name": "thingino-firmware",
@@ -45891,10 +45901,10 @@
       "owner": "mattpocock",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 352809,
+      "stars": 352956,
       "starsToday": 1170,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "openshift/release": {
       "name": "release",
@@ -45971,10 +45981,10 @@
       "owner": "nvm-sh",
       "url": "https://github.com/nvm-sh/nvm",
       "description": "Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.",
-      "stars": 96472,
-      "starsToday": 49,
+      "stars": 96479,
+      "starsToday": 30,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "github/copilot-cli": {
       "name": "copilot-cli",
@@ -46001,10 +46011,10 @@
       "owner": "Donchitos",
       "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
-      "stars": 43739,
+      "stars": 43755,
       "starsToday": 131,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "orbstack/orbstack": {
       "name": "orbstack",
@@ -46084,7 +46094,7 @@
       "stars": 11673,
       "starsToday": 18,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "llm-d/llm-d": {
       "name": "llm-d",
@@ -46331,10 +46341,10 @@
       "owner": "pi-hole",
       "url": "https://github.com/pi-hole/pi-hole",
       "description": "A black hole for Internet advertisements",
-      "stars": 62859,
+      "stars": 62861,
       "starsToday": 33,
       "addedAt": "2026-08-10T13:44:41.249Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "anthropics/claude-agent-sdk-typescript": {
       "name": "claude-agent-sdk-typescript",
@@ -46701,10 +46711,10 @@
       "owner": "ophub",
       "url": "https://github.com/ophub/fnnas",
       "description": "Supports running FnNAS on Amlogic, Allwinner, and Rockchip devices. Support a311d, s922x, s905x3, s905x2, s912, s905d, s905x, s905w, s905, s905l, rk3588, rk3568, rk3399, rk3328, h6, etc.",
-      "stars": 3528,
-      "starsToday": 24,
+      "stars": 3529,
+      "starsToday": 11,
       "addedAt": "2026-08-22T18:49:18.040Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "CISOfy/lynis": {
       "name": "lynis",
@@ -46771,10 +46781,10 @@
       "owner": "StressOzz",
       "url": "https://github.com/StressOzz/Zapret-Manager",
       "description": "Универсальный менеджер для обхода блокировок на OpenWrt",
-      "stars": 2473,
+      "stars": 2478,
       "starsToday": 7,
       "addedAt": "2026-08-28T11:24:04.195Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "omacom/omarchy": {
       "name": "omarchy",
@@ -47154,7 +47164,7 @@
       "stars": 1808,
       "starsToday": 4,
       "addedAt": "2026-09-16T11:34:52.628Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "papers-we-love/papers-we-love": {
       "name": "papers-we-love",
@@ -47401,10 +47411,10 @@
       "owner": "open-saas-directory",
       "url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
       "description": "Discover the best mac apps",
-      "stars": 2839,
-      "starsToday": 315,
+      "stars": 2843,
+      "starsToday": 28,
       "addedAt": "2026-09-26T11:25:41.304Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "agarrharr/awesome-cli-apps": {
       "name": "awesome-cli-apps",
@@ -47861,10 +47871,10 @@
       "owner": "Ryze-AI-Adgent",
       "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
-      "stars": 12866,
-      "starsToday": 184,
+      "stars": 12903,
+      "starsToday": 291,
       "addedAt": "2026-12-06T20:31:29.231Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "obsidianmd/obsidian-skills": {
       "name": "obsidian-skills",
@@ -47961,10 +47971,10 @@
       "owner": "linuxkid473",
       "url": "https://github.com/linuxkid473/gbos-x86",
       "description": "gbOS86: Googlebook OS on ordinary Intel laptops (6th gen+): CPU-instruction emulation, patched libs, boot-time hardware detection, live/installer USB.",
-      "stars": 351,
+      "stars": 353,
       "starsToday": 9,
       "addedAt": "2026-12-15T13:56:31.986Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Installomator/Installomator": {
       "name": "Installomator",
@@ -48323,10 +48333,10 @@
       "owner": "shanraisshan",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 74003,
+      "stars": 74059,
       "starsToday": 899,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "techchipnet/CamPhish": {
       "name": "CamPhish",
@@ -50228,7 +50238,7 @@
       "stars": 6185,
       "starsToday": 2,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "bradtraversy/50projects50days": {
       "name": "50projects50days",
@@ -50445,10 +50455,10 @@
       "owner": "OWASP",
       "url": "https://github.com/OWASP/wstg",
       "description": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
-      "stars": 10710,
+      "stars": 10711,
       "starsToday": 12,
       "addedAt": "2026-08-14T13:43:12.990Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "AcademySoftwareFoundation/OpenPBR": {
       "name": "OpenPBR",
@@ -51108,7 +51118,7 @@
       "stars": 374,
       "starsToday": 7,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "dart": {
@@ -51117,10 +51127,10 @@
       "owner": "edde746",
       "url": "https://github.com/edde746/plezy",
       "description": "Modern cross-platform media server client built with Flutter",
-      "stars": 4443,
+      "stars": 4444,
       "starsToday": 6,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "KaringX/karing": {
       "name": "karing",
@@ -51267,10 +51277,10 @@
       "owner": "cogwheel0",
       "url": "https://github.com/cogwheel0/conduit",
       "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
-      "stars": 2651,
+      "stars": 2653,
       "starsToday": 9,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "venera-app/venera": {
       "name": "venera",
@@ -51317,10 +51327,10 @@
       "owner": "xiaoyaocz",
       "url": "https://github.com/xiaoyaocz/dart_simple_live",
       "description": "简简单单的看直播",
-      "stars": 16305,
+      "stars": 16306,
       "starsToday": 5,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "dart-lang/sdk": {
       "name": "sdk",
@@ -51328,9 +51338,9 @@
       "url": "https://github.com/dart-lang/sdk",
       "description": "The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more.",
       "stars": 11379,
-      "starsToday": 0,
+      "starsToday": 1,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "authpass/authpass": {
       "name": "authpass",
@@ -51347,10 +51357,10 @@
       "owner": "shiyi-0x7f",
       "url": "https://github.com/shiyi-0x7f/olib-mobile",
       "description": "🤖 An open-source ebook reader built entirely with AI assistance. Third-party client, frontend interface only.",
-      "stars": 1679,
-      "starsToday": 8,
+      "stars": 1680,
+      "starsToday": 6,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "techjarves/Uncensored-Local-AI-Multiplatform": {
       "name": "Uncensored-Local-AI-Multiplatform",
@@ -51517,10 +51527,10 @@
       "owner": "ImranR98",
       "url": "https://github.com/ImranR98/Obtainium",
       "description": "Get Android app updates straight from the source.",
-      "stars": 22815,
+      "stars": 22826,
       "starsToday": 47,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "DataDog/dd-sdk-flutter": {
       "name": "dd-sdk-flutter",
@@ -51570,7 +51580,7 @@
       "stars": 14683,
       "starsToday": 9,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "UnboundTechCo/defyxVPN": {
       "name": "defyxVPN",
@@ -51597,10 +51607,10 @@
       "owner": "getlantern",
       "url": "https://github.com/getlantern/lantern",
       "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
-      "stars": 17237,
-      "starsToday": 17,
+      "stars": 17240,
+      "starsToday": 20,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "jacobaraujo7/remote_pi": {
       "name": "remote_pi",
@@ -51657,10 +51667,10 @@
       "owner": "TomBursch",
       "url": "https://github.com/TomBursch/kitchenowl",
       "description": "KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook.",
-      "stars": 3951,
+      "stars": 3952,
       "starsToday": 4,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "varunsalian/debrify": {
       "name": "debrify",
@@ -52448,9 +52458,9 @@
       "url": "https://github.com/AneryCoft/course_helper",
       "description": "学习通/雨课堂课程管理，支持签到、随堂练习等功能",
       "stars": 721,
-      "starsToday": 16,
+      "starsToday": 2,
       "addedAt": "2026-10-14T11:53:02.660Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Regncreative/Pulse": {
       "name": "Pulse",
@@ -52607,10 +52617,10 @@
       "owner": "ch6vip",
       "url": "https://github.com/ch6vip/novel-sound",
       "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
-      "stars": 2166,
-      "starsToday": 22,
+      "stars": 2168,
+      "starsToday": 20,
       "addedAt": "2026-11-13T19:42:17.020Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ComicSparks/pikapika": {
       "name": "pikapika",
@@ -52697,10 +52707,10 @@
       "owner": "Moonfin-Client",
       "url": "https://github.com/Moonfin-Client/Moonfin-Core",
       "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
-      "stars": 1401,
+      "stars": 1404,
       "starsToday": 11,
       "addedAt": "2026-12-08T02:00:01.315Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "KometTeam/Komet": {
       "name": "Komet",
@@ -52727,20 +52737,20 @@
       "owner": "lollipopkit",
       "url": "https://github.com/lollipopkit/ServerBox",
       "description": "ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.",
-      "stars": 9236,
+      "stars": 9241,
       "starsToday": 10,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Begzar/BegzarApp": {
       "name": "BegzarApp",
       "owner": "Begzar",
       "url": "https://github.com/Begzar/BegzarApp",
       "description": "Begzar, is a vpn software made for internet freedom.",
-      "stars": 727,
+      "stars": 728,
       "starsToday": 5,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "scala": {
@@ -52749,10 +52759,10 @@
       "owner": "apache",
       "url": "https://github.com/apache/spark",
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
-      "stars": 44813,
-      "starsToday": 8,
+      "stars": 44815,
+      "starsToday": 7,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "twitter/the-algorithm": {
       "name": "the-algorithm",
@@ -52769,10 +52779,10 @@
       "owner": "lichess-org",
       "url": "https://github.com/lichess-org/lila",
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
-      "stars": 19170,
+      "stars": 19171,
       "starsToday": 8,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "scala/scala": {
       "name": "scala",
@@ -52832,7 +52842,7 @@
       "stars": 128,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "zio/zio": {
       "name": "zio",
@@ -52870,9 +52880,9 @@
       "url": "https://github.com/NVIDIA/cudf-spark",
       "description": "NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs",
       "stars": 1025,
-      "starsToday": 0,
+      "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ucb-bar/riscv-torture": {
       "name": "riscv-torture",
@@ -52892,7 +52902,7 @@
       "stars": 401,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "akka/akka-core": {
       "name": "akka-core",
@@ -52922,7 +52932,7 @@
       "stars": 3952,
       "starsToday": 0,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "apache/kyuubi": {
       "name": "kyuubi",
@@ -52962,7 +52972,7 @@
       "stars": 9433,
       "starsToday": 0,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "gatling/gatling": {
       "name": "gatling",
@@ -53002,7 +53012,7 @@
       "stars": 2510,
       "starsToday": 2,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "sbt/sbt": {
       "name": "sbt",
@@ -53070,9 +53080,9 @@
       "url": "https://github.com/OpenXiangShan/XiangShan",
       "description": "Open-source high-performance RISC-V processor",
       "stars": 7484,
-      "starsToday": 4,
+      "starsToday": 1,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "scalapb/ScalaPB": {
       "name": "ScalaPB",
@@ -53372,7 +53382,7 @@
       "stars": 544,
       "starsToday": 0,
       "addedAt": "2026-09-19T12:23:08.517Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "com-lihaoyi/mill": {
       "name": "mill",
@@ -53499,10 +53509,10 @@
       "owner": "scala-native",
       "url": "https://github.com/scala-native/scala-native",
       "description": "Your favorite language gets closer to bare metal.",
-      "stars": 4724,
+      "stars": 4725,
       "starsToday": 1,
       "addedAt": "2026-10-30T12:56:31.493Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "scala-js/scala-js": {
       "name": "scala-js",
@@ -53530,9 +53540,9 @@
       "url": "https://github.com/JohnSnowLabs/spark-nlp",
       "description": "State of the Art Natural Language Processing",
       "stars": 4166,
-      "starsToday": 0,
+      "starsToday": 2,
       "addedAt": "2026-11-04T19:45:24.629Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ie3-institute/simona": {
       "name": "simona",
@@ -53582,7 +53592,7 @@
       "stars": 3056,
       "starsToday": 8,
       "addedAt": "2026-11-23T07:39:24.705Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "starlake-ai/qod": {
       "name": "qod",
@@ -53639,10 +53649,10 @@
       "owner": "NeverBlink-OSS",
       "url": "https://github.com/NeverBlink-OSS/ohi",
       "description": "Find and download ontologies, and validate and convert LinkML schemas. One CLI for Linux, macOS and Windows, with libraries for Python, JS, the JVM and native code.",
-      "stars": 139,
-      "starsToday": 16,
+      "stars": 140,
+      "starsToday": 9,
       "addedAt": "2026-12-18T12:46:12.024Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "typelevel/fs2": {
       "name": "fs2",
@@ -53661,10 +53671,10 @@
       "owner": "plausible",
       "url": "https://github.com/plausible/analytics",
       "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
-      "stars": 30157,
+      "stars": 30161,
       "starsToday": 14,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "operately/operately": {
       "name": "operately",
@@ -53681,10 +53691,10 @@
       "owner": "elixir-lang",
       "url": "https://github.com/elixir-lang/elixir",
       "description": "Simple from zero to scale",
-      "stars": 26790,
-      "starsToday": 4,
+      "stars": 26791,
+      "starsToday": 5,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "kieraneglin/pinchflat": {
       "name": "pinchflat",
@@ -53694,7 +53704,7 @@
       "stars": 5513,
       "starsToday": 3,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "teslamate-org/teslamate": {
       "name": "teslamate",
@@ -53751,10 +53761,10 @@
       "owner": "phoenixframework",
       "url": "https://github.com/phoenixframework/phoenix",
       "description": "Peace of mind from prototype to production",
-      "stars": 23240,
-      "starsToday": 0,
+      "stars": 23241,
+      "starsToday": 2,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "blockscout/blockscout": {
       "name": "blockscout",
@@ -53764,7 +53774,7 @@
       "stars": 4797,
       "starsToday": 2,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "openai/symphony": {
       "name": "symphony",
@@ -53791,10 +53801,10 @@
       "owner": "supabase",
       "url": "https://github.com/supabase/realtime",
       "description": "Broadcast, Presence, and Postgres Changes via WebSockets",
-      "stars": 7711,
-      "starsToday": 0,
+      "stars": 7712,
+      "starsToday": 1,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "phoenixframework/phoenix_live_view": {
       "name": "phoenix_live_view",
@@ -54192,9 +54202,9 @@
       "url": "https://github.com/tuist/tuist",
       "description": "Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.",
       "stars": 5884,
-      "starsToday": 2,
+      "starsToday": 0,
       "addedAt": "2026-09-17T11:41:59.288Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "papercups-io/papercups": {
       "name": "papercups",
@@ -54443,10 +54453,10 @@
       "owner": "simplex-chat",
       "url": "https://github.com/simplex-chat/simplex-chat",
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
-      "stars": 19921,
+      "stars": 19920,
       "starsToday": 4,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "simonmichael/hledger": {
       "name": "hledger",
@@ -54473,10 +54483,10 @@
       "owner": "monoscope-tech",
       "url": "https://github.com/monoscope-tech/monoscope",
       "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
-      "stars": 2250,
+      "stars": 2251,
       "starsToday": 5,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "IntersectMBO/ouroboros-consensus": {
       "name": "ouroboros-consensus",
@@ -54493,10 +54503,10 @@
       "owner": "jgm",
       "url": "https://github.com/jgm/pandoc",
       "description": "Universal markup converter",
-      "stars": 47322,
+      "stars": 47323,
       "starsToday": 11,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "IntersectMBO/cardano-ledger": {
       "name": "cardano-ledger",
@@ -54506,7 +54516,7 @@
       "stars": 297,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "diku-dk/futhark": {
       "name": "futhark",
@@ -54526,7 +54536,7 @@
       "stars": 27800,
       "starsToday": 5,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "haskell/cabal": {
       "name": "cabal",
@@ -54546,7 +54556,7 @@
       "stars": 3005,
       "starsToday": 5,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "haskell/haskell-language-server": {
       "name": "haskell-language-server",
@@ -54563,10 +54573,10 @@
       "owner": "koalaman",
       "url": "https://github.com/koalaman/shellcheck",
       "description": "ShellCheck, a static analysis tool for shell scripts",
-      "stars": 40495,
+      "stars": 40497,
       "starsToday": 8,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "digital-asset/daml": {
       "name": "daml",
@@ -54623,10 +54633,10 @@
       "owner": "hadolint",
       "url": "https://github.com/hadolint/hadolint",
       "description": "Dockerfile linter, validate inline bash, written in Haskell",
-      "stars": 12589,
+      "stars": 12588,
       "starsToday": 8,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "wireapp/wire-server": {
       "name": "wire-server",
@@ -55045,10 +55055,10 @@
       "owner": "koreader",
       "url": "https://github.com/koreader/koreader",
       "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
-      "stars": 31904,
+      "stars": 31906,
       "starsToday": 24,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "neovim/nvim-lspconfig": {
       "name": "nvim-lspconfig",
@@ -55096,9 +55106,9 @@
       "url": "https://github.com/id577/FS25_AdvancedDamageSystem",
       "description": "Advanced Damage System mod for Farming Simulator 25",
       "stars": 372,
-      "starsToday": 1,
+      "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "kevinhwang91/nvim-ufo": {
       "name": "nvim-ufo",
@@ -55128,7 +55138,7 @@
       "stars": 316,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Courseplay/Courseplay_FS25": {
       "name": "Courseplay_FS25",
@@ -55256,19 +55266,19 @@
       "url": "https://github.com/apache/apisix",
       "description": "The Cloud-Native API Gateway and AI Gateway",
       "stars": 17451,
-      "starsToday": 6,
+      "starsToday": 3,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "nvim-lua/kickstart.nvim": {
       "name": "kickstart.nvim",
       "owner": "nvim-lua",
       "url": "https://github.com/nvim-lua/kickstart.nvim",
       "description": "A launch point for your personal nvim configuration",
-      "stars": 31758,
-      "starsToday": 11,
+      "stars": 31759,
+      "starsToday": 8,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "MeanderingProgrammer/render-markdown.nvim": {
       "name": "render-markdown.nvim",
@@ -55336,9 +55346,9 @@
       "url": "https://github.com/xmake-io/xmake",
       "description": "🔥 A cross-platform build utility based on Lua",
       "stars": 12368,
-      "starsToday": 6,
+      "starsToday": 4,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "LandSandBoat/server": {
       "name": "server",
@@ -55408,7 +55418,7 @@
       "stars": 6984,
       "starsToday": 3,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "folke/lazy.nvim": {
       "name": "lazy.nvim",
@@ -55685,10 +55695,10 @@
       "owner": "pd2-stuff",
       "url": "https://github.com/pd2-stuff/DLC-Unlocker-PD2",
       "description": "Unlocks all existing DLCS in payday 2",
-      "stars": 292,
+      "stars": 293,
       "starsToday": 0,
       "addedAt": "2026-08-14T13:43:12.990Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "JoeBidenWhatAreYouHiding/kx": {
       "name": "kx",
@@ -55805,10 +55815,10 @@
       "owner": "bol-van",
       "url": "https://github.com/bol-van/zapret-win-bundle",
       "description": "zapret and blockcheck binary bundle for windows",
-      "stars": 1995,
+      "stars": 1996,
       "starsToday": 3,
       "addedAt": "2026-08-18T13:07:37.402Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Mateuzkl/forgottenserver-downgrade-1.8-8.60": {
       "name": "forgottenserver-downgrade-1.8-8.60",
@@ -55978,7 +55988,7 @@
       "stars": 4114,
       "starsToday": 0,
       "addedAt": "2026-08-24T13:13:07.036Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "folke/flash.nvim": {
       "name": "flash.nvim",
@@ -56175,10 +56185,10 @@
       "owner": "lite-xl",
       "url": "https://github.com/lite-xl/lite-xl",
       "description": "A lightweight text editor written in Lua",
-      "stars": 6618,
+      "stars": 6617,
       "starsToday": 3,
       "addedAt": "2026-09-03T11:15:08.244Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "obsidian-nvim/obsidian.nvim": {
       "name": "obsidian.nvim",
@@ -56646,9 +56656,9 @@
       "url": "https://github.com/alpinelinux/docker-alpine",
       "description": "Official Alpine Linux Docker image. Win at minimalism!",
       "stars": 1323,
-      "starsToday": 1,
+      "starsToday": 2,
       "addedAt": "2026-10-22T11:53:24.216Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "LunarVim/LunarVim": {
       "name": "LunarVim",
@@ -56665,10 +56675,10 @@
       "owner": "RLS-Modding",
       "url": "https://github.com/RLS-Modding/rls_career_overhaul",
       "description": "A Career Overhaul mod for BeamNG.drive! Enhances various aspects of the game, including freeroam events, police interactions, the economy, deliveries, insurance, garage space, and dealerships. Dive into a more immersive and challenging career mode enriched with new features and improvements.",
-      "stars": 307,
-      "starsToday": 0,
+      "stars": 308,
+      "starsToday": 1,
       "addedAt": "2026-10-25T11:30:30.520Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Hekili/hekili": {
       "name": "hekili",
@@ -56735,10 +56745,10 @@
       "owner": "aimeoa",
       "url": "https://github.com/aimeoa/hanshuang-codex",
       "description": "针对GPT 6.0,workbuddyV4.1flash的破甲实验项目",
-      "stars": 1448,
+      "stars": 1450,
       "starsToday": 38,
       "addedAt": "2026-11-06T19:24:37.813Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "hrsh7th/cmp-nvim-lsp": {
       "name": "cmp-nvim-lsp",
@@ -56895,10 +56905,10 @@
       "owner": "Flowseal",
       "url": "https://github.com/Flowseal/zapret-discord-youtube",
       "description": "",
-      "stars": 38306,
-      "starsToday": 61,
+      "stars": 38324,
+      "starsToday": 57,
       "addedAt": "2026-12-04T20:51:33.160Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Sjj1024/PakePlus-Android": {
       "name": "PakePlus-Android",
@@ -56978,7 +56988,7 @@
       "stars": 296,
       "starsToday": 4,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "latex3/luaotfload": {
       "name": "luaotfload",
@@ -56988,7 +56998,7 @@
       "stars": 72,
       "starsToday": 0,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "r": {
@@ -57000,7 +57010,7 @@
       "stars": 901,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rstudio/shiny": {
       "name": "shiny",
@@ -57060,7 +57070,7 @@
       "stars": 2830,
       "starsToday": 1,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "jinworks/CellChat": {
       "name": "CellChat",
@@ -57070,7 +57080,7 @@
       "stars": 702,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "hadley/r4ds": {
       "name": "r4ds",
@@ -57200,7 +57210,7 @@
       "stars": 259,
       "starsToday": 1,
       "addedAt": "2026-09-08T11:19:55.080Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ipea/geocodebr": {
       "name": "geocodebr",
@@ -57360,7 +57370,7 @@
       "stars": 971,
       "starsToday": 0,
       "addedAt": "2026-10-30T12:56:31.493Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "JohsEnevoldsen/literature-clock": {
       "name": "literature-clock",
@@ -57469,10 +57479,10 @@
       "owner": "JuliaLang",
       "url": "https://github.com/JuliaLang/julia",
       "description": "The Julia Programming Language",
-      "stars": 49337,
+      "stars": 49340,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "CliMA/Oceananigans.jl": {
       "name": "Oceananigans.jl",
@@ -57482,7 +57492,7 @@
       "stars": 1467,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "CliMA/ClimaAtmos.jl": {
       "name": "ClimaAtmos.jl",
@@ -57502,7 +57512,7 @@
       "stars": 745,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "CliMA/ClimaCoupler.jl": {
       "name": "ClimaCoupler.jl",
@@ -57562,7 +57572,7 @@
       "stars": 2846,
       "starsToday": 0,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "trixi-framework/Trixi.jl": {
       "name": "Trixi.jl",
@@ -57882,7 +57892,7 @@
       "stars": 168,
       "starsToday": 0,
       "addedAt": "2026-12-17T13:06:09.026Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "zig": {
@@ -57901,20 +57911,20 @@
       "owner": "ziglang",
       "url": "https://github.com/ziglang/zig",
       "description": "Moved to Codeberg",
-      "stars": 43481,
-      "starsToday": 2,
+      "stars": 43482,
+      "starsToday": 4,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ghostty-org/ghostty": {
       "name": "ghostty",
       "owner": "ghostty-org",
       "url": "https://github.com/ghostty-org/ghostty",
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-      "stars": 65302,
-      "starsToday": 34,
+      "stars": 65305,
+      "starsToday": 24,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "neurosnap/zmx": {
       "name": "zmx",
@@ -57991,20 +58001,20 @@
       "owner": "ddalcu",
       "url": "https://github.com/ddalcu/mlx-serve",
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
-      "stars": 2926,
+      "stars": 2927,
       "starsToday": 12,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "lightpanda-io/browser": {
       "name": "browser",
       "owner": "lightpanda-io",
       "url": "https://github.com/lightpanda-io/browser",
       "description": "Lightpanda: the headless browser designed for AI and automation",
-      "stars": 43518,
-      "starsToday": 43,
+      "stars": 43524,
+      "starsToday": 45,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "tigerbeetle/tigerbeetle": {
       "name": "tigerbeetle",
@@ -58012,19 +58022,19 @@
       "url": "https://github.com/tigerbeetle/tigerbeetle",
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "stars": 17640,
-      "starsToday": 3,
+      "starsToday": 10,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Loongphy/codex-auth": {
       "name": "codex-auth",
       "owner": "Loongphy",
       "url": "https://github.com/Loongphy/codex-auth",
       "description": "A CLI tool to switch and manage Codex accounts",
-      "stars": 2933,
-      "starsToday": 5,
+      "stars": 2934,
+      "starsToday": 3,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ZigEmbeddedGroup/microzig": {
       "name": "microzig",
@@ -58381,10 +58391,10 @@
       "owner": "ashhart",
       "url": "https://github.com/ashhart/TensorFold",
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "stars": 2794,
-      "starsToday": 5,
+      "stars": 2796,
+      "starsToday": 13,
       "addedAt": "2026-10-08T13:30:15.724Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "vercel-labs/fx": {
       "name": "fx",
@@ -58452,9 +58462,9 @@
       "url": "https://github.com/duanebester/gooey",
       "description": "Gooey is a hybrid immediate/retained mode UI library designed for building fast, GPU-rendered cross-platform applications",
       "stars": 737,
-      "starsToday": 5,
+      "starsToday": 2,
       "addedAt": "2026-11-05T19:57:05.467Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "manishrjain/egres": {
       "name": "egres",
@@ -58521,10 +58531,10 @@
       "owner": "beamivalice",
       "url": "https://github.com/beamivalice/sushi",
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
-      "stars": 718,
+      "stars": 719,
       "starsToday": 10,
       "addedAt": "2026-11-20T20:20:41.941Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "zolotukhin/zinc": {
       "name": "zinc",
@@ -58763,10 +58773,10 @@
       "owner": "sparkle-project",
       "url": "https://github.com/sparkle-project/Sparkle",
       "description": "A software update framework for macOS",
-      "stars": 10081,
+      "stars": 10080,
       "starsToday": 4,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "google/eDistantObject": {
       "name": "eDistantObject",
@@ -58846,7 +58856,7 @@
       "stars": 16579,
       "starsToday": 7,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "realm/realm-swift": {
       "name": "realm-swift",
@@ -58866,7 +58876,7 @@
       "stars": 62,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "CocoaLumberjack/CocoaLumberjack": {
       "name": "CocoaLumberjack",
@@ -58896,7 +58906,7 @@
       "stars": 293,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "adjust/ios_sdk": {
       "name": "ios_sdk",
@@ -58906,7 +58916,7 @@
       "stars": 680,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "BranchMetrics/ios-branch-sdk-spm": {
       "name": "ios-branch-sdk-spm",
@@ -58956,7 +58966,7 @@
       "stars": 7574,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "CleverTap/CTNotificationService": {
       "name": "CTNotificationService",
@@ -59006,7 +59016,7 @@
       "stars": 57,
       "starsToday": 0,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "kstenerud/KSCrash": {
       "name": "KSCrash",
@@ -59016,7 +59026,7 @@
       "stars": 4517,
       "starsToday": 0,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "google/GoogleUtilities": {
       "name": "GoogleUtilities",
@@ -59026,7 +59036,7 @@
       "stars": 136,
       "starsToday": 0,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "youtube/youtube-ios-player-helper": {
       "name": "youtube-ios-player-helper",
@@ -59046,7 +59056,7 @@
       "stars": 3828,
       "starsToday": 0,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "PureLayout/PureLayout": {
       "name": "PureLayout",
@@ -59086,7 +59096,7 @@
       "stars": 263,
       "starsToday": 0,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Mininglamp-OSS/octo-ios": {
       "name": "octo-ios",
@@ -59126,7 +59136,7 @@
       "stars": 66,
       "starsToday": 0,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "noah-nuebling/mac-mouse-fix": {
       "name": "mac-mouse-fix",
@@ -59773,10 +59783,10 @@
       "owner": "NeoFreeBird",
       "url": "https://github.com/NeoFreeBird/app",
       "description": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.",
-      "stars": 2284,
+      "stars": 2287,
       "starsToday": 11,
       "addedAt": "2026-10-13T14:12:21.621Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "mParticle/mparticle-apple-sdk": {
       "name": "mparticle-apple-sdk",
@@ -59836,7 +59846,7 @@
       "stars": 2936,
       "starsToday": 36,
       "addedAt": "2026-11-11T19:36:01.698Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Turbo1123/Turbo-IO": {
       "name": "Turbo-IO",
@@ -59866,7 +59876,7 @@
       "stars": 1756,
       "starsToday": 1,
       "addedAt": "2026-12-11T15:07:04.996Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "seedds/nxnative": {
       "name": "nxnative",
@@ -59918,7 +59928,7 @@
       "stars": 624,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "yaml/yaml-test-suite": {
       "name": "yaml-test-suite",
@@ -59948,17 +59958,17 @@
       "stars": 19882,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "exiftool/exiftool": {
       "name": "exiftool",
       "owner": "exiftool",
       "url": "https://github.com/exiftool/exiftool",
       "description": "ExifTool meta information reader/writer",
-      "stars": 5445,
+      "stars": 5446,
       "starsToday": 4,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "szTheory/exifcleaner": {
       "name": "exifcleaner",
@@ -59988,7 +59998,7 @@
       "stars": 1568,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "awsdocs/aws-cdk-guide": {
       "name": "aws-cdk-guide",
@@ -60038,7 +60048,7 @@
       "stars": 1727,
       "starsToday": 0,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "glpi-project/glpi-agent": {
       "name": "glpi-agent",
@@ -60048,7 +60058,7 @@
       "stars": 537,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "adrienverge/openfortivpn": {
       "name": "openfortivpn",
@@ -60068,7 +60078,7 @@
       "stars": 94,
       "starsToday": 0,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Zimbra/zm-build": {
       "name": "zm-build",
@@ -60108,7 +60118,7 @@
       "stars": 1844,
       "starsToday": 0,
       "addedAt": "2026-08-09T13:15:49.422Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "metabrainz/musicbrainz-server": {
       "name": "musicbrainz-server",
@@ -60358,7 +60368,7 @@
       "stars": 403,
       "starsToday": 0,
       "addedAt": "2026-10-06T18:22:26.943Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "sipwise/rtpengine": {
       "name": "rtpengine",
@@ -60467,20 +60477,20 @@
       "owner": "metabase",
       "url": "https://github.com/metabase/metabase",
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data 📊",
-      "stars": 51010,
+      "stars": 51013,
       "starsToday": 18,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "logseq/logseq": {
       "name": "logseq",
       "owner": "logseq",
       "url": "https://github.com/logseq/logseq",
       "description": "A privacy-first, open-source platform for knowledge management and collaboration. Download link: http://github.com/logseq/logseq/releases. roadmap: https://logseq.io/p/NX4mc_ggEV",
-      "stars": 45943,
+      "stars": 45944,
       "starsToday": 13,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "cognitect-labs/test-runner": {
       "name": "test-runner",
@@ -60507,10 +60517,10 @@
       "owner": "penpot",
       "url": "https://github.com/penpot/penpot",
       "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
-      "stars": 63624,
+      "stars": 63629,
       "starsToday": 23,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "unclebob/swarm-forge": {
       "name": "swarm-forge",
@@ -60540,7 +60550,7 @@
       "stars": 82242,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "replikativ/datahike": {
       "name": "datahike",
@@ -60682,7 +60692,7 @@
       "stars": 12350,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ninenines/ranch": {
       "name": "ranch",
@@ -60749,10 +60759,10 @@
       "owner": "emqx",
       "url": "https://github.com/emqx/emqx",
       "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
-      "stars": 17019,
+      "stars": 17020,
       "starsToday": 5,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "blt/port_compiler": {
       "name": "port_compiler",
@@ -60911,20 +60921,20 @@
       "owner": "neovim",
       "url": "https://github.com/neovim/neovim",
       "description": "Vim-fork focused on extensibility and usability",
-      "stars": 104469,
+      "stars": 104474,
       "starsToday": 46,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "vim/vim": {
       "name": "vim",
       "owner": "vim",
       "url": "https://github.com/vim/vim",
       "description": "The official Vim repository",
-      "stars": 41454,
+      "stars": 41457,
       "starsToday": 25,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "andymass/vim-matchup": {
       "name": "vim-matchup",
@@ -61021,10 +61031,10 @@
       "owner": "morhetz",
       "url": "https://github.com/morhetz/gruvbox",
       "description": "Retro groove color scheme for Vim",
-      "stars": 15877,
+      "stars": 15879,
       "starsToday": 2,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "dhruvasagar/vim-table-mode": {
       "name": "vim-table-mode",
@@ -61044,7 +61054,7 @@
       "stars": 11736,
       "starsToday": 2,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "vim-syntastic/syntastic": {
       "name": "syntastic",
@@ -61231,10 +61241,10 @@
       "owner": "derekhe",
       "url": "https://github.com/derekhe/msfs2020-map-enhancement",
       "description": "MSFS2020 Map Enhancement",
-      "stars": 365,
+      "stars": 366,
       "starsToday": 0,
       "addedAt": "2026-08-04T14:02:23.842Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "romainl/vim-cool": {
       "name": "vim-cool",
@@ -61451,10 +61461,10 @@
       "owner": "kristijanhusak",
       "url": "https://github.com/kristijanhusak/vim-dadbod-ui",
       "description": "Simple UI for https://github.com/tpope/vim-dadbod",
-      "stars": 2064,
+      "stars": 2063,
       "starsToday": 1,
       "addedAt": "2026-08-09T13:15:49.422Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "kristijanhusak/vim-dadbod-completion": {
       "name": "vim-dadbod-completion",
@@ -61666,7 +61676,7 @@
       "stars": 8603,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "dunglas/symfony-docker": {
       "name": "symfony-docker",
@@ -61753,10 +61763,10 @@
       "owner": "vulhub",
       "url": "https://github.com/vulhub/vulhub",
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
-      "stars": 21617,
-      "starsToday": 6,
+      "stars": 21618,
+      "starsToday": 21,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "autowarefoundation/autoware": {
       "name": "autoware",
@@ -61764,9 +61774,9 @@
       "url": "https://github.com/autowarefoundation/autoware",
       "description": "Autoware - the world's leading open-source software project for autonomous driving",
       "stars": 12327,
-      "starsToday": 3,
+      "starsToday": 1,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "redhat-openshift-ecosystem/certified-operators": {
       "name": "certified-operators",
@@ -61784,9 +61794,9 @@
       "url": "https://github.com/microsoft/vscode-remote-release",
       "description": "Visual Studio Code Remote Development: Open any folder in WSL, in a Docker container, or on a remote machine using SSH and take advantage of VS Code's full feature set.",
       "stars": 4225,
-      "starsToday": 2,
+      "starsToday": 1,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "dotnet/dotnet-docker": {
       "name": "dotnet-docker",
@@ -61853,10 +61863,10 @@
       "owner": "goldbergyoni",
       "url": "https://github.com/goldbergyoni/nodebestpractices",
       "description": "✅ The Node.js best practices list (July 2026)",
-      "stars": 105813,
+      "stars": 105815,
       "starsToday": 6,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "render-examples/mysql": {
       "name": "mysql",
@@ -61904,9 +61914,9 @@
       "url": "https://github.com/docker-library/php",
       "description": "Docker Official Image packaging for PHP",
       "stars": 4146,
-      "starsToday": 2,
+      "starsToday": 0,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "corretto/corretto-docker": {
       "name": "corretto-docker",
@@ -61916,7 +61926,7 @@
       "stars": 202,
       "starsToday": 0,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "zabbix/zabbix-docker": {
       "name": "zabbix-docker",
@@ -62146,7 +62156,7 @@
       "stars": 29,
       "starsToday": 0,
       "addedAt": "2026-09-23T16:59:42.599Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "arc42/arc42-template": {
       "name": "arc42-template",
@@ -62176,7 +62186,7 @@
       "stars": 297,
       "starsToday": 0,
       "addedAt": "2026-10-08T23:21:13.666Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "glpi-project/docker-images": {
       "name": "docker-images",
@@ -62283,10 +62293,10 @@
       "owner": "anthropics",
       "url": "https://github.com/anthropics/oss-scanner",
       "description": "",
-      "stars": 1999,
+      "stars": 2002,
       "starsToday": 13,
       "addedAt": "2026-12-08T18:27:22.648Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "poulainpi/oryx-with-custom-qmk": {
       "name": "oryx-with-custom-qmk",
@@ -62365,20 +62375,20 @@
       "owner": "AI4Finance-Foundation",
       "url": "https://github.com/AI4Finance-Foundation/FinRL",
       "description": "FinRL®: Financial Reinforcement Learning. 🔥",
-      "stars": 17350,
+      "stars": 17353,
       "starsToday": 11,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ed-donner/llm_engineering": {
       "name": "llm_engineering",
       "owner": "ed-donner",
       "url": "https://github.com/ed-donner/llm_engineering",
       "description": "Repo to accompany my mastering LLM engineering course",
-      "stars": 8291,
+      "stars": 8293,
       "starsToday": 9,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "mrdbourke/zero-to-mastery-ml": {
       "name": "zero-to-mastery-ml",
@@ -62435,10 +62445,10 @@
       "owner": "ed-donner",
       "url": "https://github.com/ed-donner/agents",
       "description": "Repo for the Complete Agentic AI Engineering Course",
-      "stars": 6802,
+      "stars": 6803,
       "starsToday": 6,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "jakevdp/PythonDataScienceHandbook": {
       "name": "PythonDataScienceHandbook",
@@ -62455,20 +62465,20 @@
       "owner": "fastai",
       "url": "https://github.com/fastai/fastbook",
       "description": "The fastai book, published as Jupyter Notebooks",
-      "stars": 25600,
-      "starsToday": 12,
+      "stars": 25608,
+      "starsToday": 6,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "langchain-ai/rag-from-scratch": {
       "name": "rag-from-scratch",
       "owner": "langchain-ai",
       "url": "https://github.com/langchain-ai/rag-from-scratch",
       "description": "",
-      "stars": 10322,
+      "stars": 10323,
       "starsToday": 4,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "karpathy/nn-zero-to-hero": {
       "name": "nn-zero-to-hero",
@@ -62495,10 +62505,10 @@
       "owner": "AI4Finance-Foundation",
       "url": "https://github.com/AI4Finance-Foundation/FinGPT",
       "description": "FinGPT: Open-Source Financial Large Language Models! Revolutionize 🔥 We release the trained model on HuggingFace.",
-      "stars": 21830,
+      "stars": 21831,
       "starsToday": 9,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Lordog/dive-into-llms": {
       "name": "dive-into-llms",
@@ -62595,10 +62605,10 @@
       "owner": "mrdbourke",
       "url": "https://github.com/mrdbourke/pytorch-deep-learning",
       "description": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
-      "stars": 19581,
+      "stars": 19583,
       "starsToday": 9,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "NielsRogge/Transformers-Tutorials": {
       "name": "Transformers-Tutorials",
@@ -62625,10 +62635,10 @@
       "owner": "gepa-ai",
       "url": "https://github.com/gepa-ai/gepa",
       "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
-      "stars": 7901,
+      "stars": 7902,
       "starsToday": 10,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "datawhalechina/self-llm": {
       "name": "self-llm",
@@ -62726,9 +62736,9 @@
       "url": "https://github.com/NirDiamant/GenAI_Agents",
       "description": "50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems.",
       "stars": 25311,
-      "starsToday": 16,
+      "starsToday": 11,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "NirDiamant/agents-towards-production": {
       "name": "agents-towards-production",
@@ -62755,10 +62765,10 @@
       "owner": "DataTalksClub",
       "url": "https://github.com/DataTalksClub/llm-zoomcamp",
       "description": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
-      "stars": 7942,
-      "starsToday": 9,
+      "stars": 7945,
+      "starsToday": 5,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "langchain-ai/langchain-academy": {
       "name": "langchain-academy",
@@ -62838,7 +62848,7 @@
       "stars": 18942,
       "starsToday": 8,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Lifelong-Robot-Learning/LIBERO": {
       "name": "LIBERO",
@@ -62915,10 +62925,10 @@
       "owner": "facebookresearch",
       "url": "https://github.com/facebookresearch/dinov2",
       "description": "PyTorch code and models for the DINOv2 self-supervised learning method.",
-      "stars": 13643,
+      "stars": 13645,
       "starsToday": 2,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "guipsamora/pandas_exercises": {
       "name": "pandas_exercises",
@@ -62935,10 +62945,10 @@
       "owner": "ageron",
       "url": "https://github.com/ageron/handson-mlp",
       "description": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, PyTorch, and Hugging Face libraries.",
-      "stars": 2353,
+      "stars": 2355,
       "starsToday": 2,
       "addedAt": "2026-08-08T13:12:53.850Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "openai/CLIP": {
       "name": "CLIP",
@@ -63115,10 +63125,10 @@
       "owner": "chiphuyen",
       "url": "https://github.com/chiphuyen/aie-book",
       "description": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
-      "stars": 18702,
+      "stars": 18706,
       "starsToday": 17,
       "addedAt": "2026-08-12T13:47:42.384Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "unslothai/notebooks": {
       "name": "notebooks",
@@ -63138,7 +63148,7 @@
       "stars": 30779,
       "starsToday": 12,
       "addedAt": "2026-08-13T13:48:41.343Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "microsoft/mcp-for-beginners": {
       "name": "mcp-for-beginners",
@@ -63185,10 +63195,10 @@
       "owner": "google-gemini",
       "url": "https://github.com/google-gemini/cookbook",
       "description": "Examples and guides for using the Gemini API",
-      "stars": 18281,
+      "stars": 18287,
       "starsToday": 23,
       "addedAt": "2026-08-15T12:59:08.870Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rlabbe/Kalman-and-Bayesian-Filters-in-Python": {
       "name": "Kalman-and-Bayesian-Filters-in-Python",
@@ -63395,10 +63405,10 @@
       "owner": "The-Art-of-Hacking",
       "url": "https://github.com/The-Art-of-Hacking/h4cker",
       "description": "This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
-      "stars": 30672,
+      "stars": 30673,
       "starsToday": 15,
       "addedAt": "2026-08-28T22:20:43.156Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "AkashSingh3031/The-Complete-FAANG-Preparation": {
       "name": "The-Complete-FAANG-Preparation",
@@ -63428,7 +63438,7 @@
       "stars": 24059,
       "starsToday": 10,
       "addedAt": "2026-08-31T13:51:43.562Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "alphacep/vosk-api": {
       "name": "vosk-api",
@@ -64025,10 +64035,10 @@
       "owner": "ed-donner",
       "url": "https://github.com/ed-donner/undercover",
       "description": "",
-      "stars": 186,
+      "stars": 187,
       "starsToday": 2,
       "addedAt": "2026-11-20T07:15:41.892Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "huggingface/blog": {
       "name": "blog",
@@ -64115,10 +64125,10 @@
       "owner": "facebookexperimental",
       "url": "https://github.com/facebookexperimental/Robyn",
       "description": "Robyn is an experimental, AI/ML-powered and open sourced Marketing Mix Modeling (MMM) package from Meta Marketing Science. Our mission is to democratise modeling knowledge, inspire the industry through innovation, reduce human bias in the modeling process & build a strong open source marketing science community.",
-      "stars": 1550,
+      "stars": 1551,
       "starsToday": 2,
       "addedAt": "2026-12-17T13:06:09.026Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "APSIMInitiative/ApsimX": {
       "name": "ApsimX",
@@ -64135,10 +64145,10 @@
       "owner": "GoogleCloudPlatform",
       "url": "https://github.com/GoogleCloudPlatform/devrel-demos",
       "description": "This repo is for code that supports talks, blogs, and other activities the Google Cloud Developer Relations team engages in.",
-      "stars": 475,
+      "stars": 479,
       "starsToday": 19,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "vue": {
@@ -64857,10 +64867,10 @@
       "owner": "zyronon",
       "url": "https://github.com/zyronon/TypeWords",
       "description": "Practice English, one strike, one step forward",
-      "stars": 12687,
-      "starsToday": 23,
+      "stars": 12693,
+      "starsToday": 20,
       "addedAt": "2026-08-18T13:07:37.402Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "hefengxian/my-ielts": {
       "name": "my-ielts",
@@ -65509,10 +65519,10 @@
       "owner": "imputnet",
       "url": "https://github.com/imputnet/cobalt",
       "description": "best way to save what you love",
-      "stars": 48058,
+      "stars": 48061,
       "starsToday": 28,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "seanmorley15/AdventureLog": {
       "name": "AdventureLog",
@@ -65549,10 +65559,10 @@
       "owner": "open-webui",
       "url": "https://github.com/open-webui/desktop",
       "description": "Open WebUI Desktop 🌐",
-      "stars": 3431,
+      "stars": 3432,
       "starsToday": 18,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "sveltejs/svelte.dev": {
       "name": "svelte.dev",
@@ -65582,7 +65592,7 @@
       "stars": 179,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "satisfactorymodding/SatisfactoryModManager": {
       "name": "SatisfactoryModManager",
@@ -65692,7 +65702,7 @@
       "stars": 9646,
       "starsToday": 4,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Xyphyn/photon": {
       "name": "photon",
@@ -66039,10 +66049,10 @@
       "owner": "open-webui",
       "url": "https://github.com/open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 161500,
+      "stars": 161519,
       "starsToday": 113,
       "addedAt": "2026-11-04T19:45:24.629Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "leacho73/panalume": {
       "name": "panalume",
@@ -66084,7 +66094,7 @@
       "stars": 5065,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "pret/pokecrystal": {
       "name": "pokecrystal",
@@ -66124,7 +66134,7 @@
       "stars": 904,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "BLAKE3-team/BLAKE3": {
       "name": "BLAKE3",
@@ -66134,7 +66144,7 @@
       "stars": 6582,
       "starsToday": 2,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "cRz-Shadows/Pokemon_Yellow_Legacy": {
       "name": "Pokemon_Yellow_Legacy",
@@ -66151,10 +66161,10 @@
       "owner": "chrislgarry",
       "url": "https://github.com/chrislgarry/Apollo-11",
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
-      "stars": 77587,
+      "stars": 77589,
       "starsToday": 31,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "RibShark/OmniDrive": {
       "name": "OmniDrive",
@@ -66184,7 +66194,7 @@
       "stars": 1712,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "vxunderground/MalwareSourceCode": {
       "name": "MalwareSourceCode",
@@ -66194,7 +66204,7 @@
       "stars": 19017,
       "starsToday": 4,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "apple/swift-nio-ssl": {
       "name": "swift-nio-ssl",
@@ -66304,7 +66314,7 @@
       "stars": 501,
       "starsToday": 0,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "cemu-project/cemu_graphic_packs": {
       "name": "cemu_graphic_packs",
@@ -66374,7 +66384,7 @@
       "stars": 1281,
       "starsToday": 1,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "apache/arrow-go": {
       "name": "arrow-go",
@@ -66384,7 +66394,7 @@
       "stars": 434,
       "starsToday": 1,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "cRz-Shadows/Pokemon_Crystal_Legacy": {
       "name": "Pokemon_Crystal_Legacy",
@@ -66404,7 +66414,7 @@
       "stars": 978,
       "starsToday": 0,
       "addedAt": "2026-08-10T13:44:41.249Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "kanaka/mal": {
       "name": "mal",
@@ -66484,7 +66494,7 @@
       "stars": 154,
       "starsToday": 0,
       "addedAt": "2026-08-24T13:13:07.036Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "pret/pokediamond": {
       "name": "pokediamond",
@@ -66574,7 +66584,7 @@
       "stars": 3257,
       "starsToday": 1,
       "addedAt": "2026-09-16T21:18:37.270Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "SpinalHDL/VexRiscv": {
       "name": "VexRiscv",
@@ -66621,10 +66631,10 @@
       "owner": "ThirteenAG",
       "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
       "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
-      "stars": 3840,
+      "stars": 3843,
       "starsToday": 4,
       "addedAt": "2026-10-29T13:01:35.718Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "canassa/betrayal-at-krondor": {
       "name": "betrayal-at-krondor",
@@ -66694,7 +66704,7 @@
       "stars": 297,
       "starsToday": 1,
       "addedAt": "2026-12-08T18:27:22.648Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "PrincetonUniversity/openpiton": {
       "name": "openpiton",
@@ -66721,10 +66731,10 @@
       "owner": "86Box",
       "url": "https://github.com/86Box/roms",
       "description": "ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this repository is to clone it instead of downloading the tagged releases.",
-      "stars": 766,
+      "stars": 767,
       "starsToday": 1,
       "addedAt": "2026-12-17T05:52:46.230Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "nim": {
@@ -66736,7 +66746,7 @@
       "stars": 18358,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "status-im/nimbus-eth2": {
       "name": "nimbus-eth2",
@@ -66786,7 +66796,7 @@
       "stars": 249,
       "starsToday": 0,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "status-im/nimbus-eth1": {
       "name": "nimbus-eth1",
@@ -66865,10 +66875,10 @@
       "owner": "iv-org",
       "url": "https://github.com/iv-org/invidious",
       "description": "Invidious is an alternative front-end to YouTube",
-      "stars": 26419,
+      "stars": 26418,
       "starsToday": 12,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "crystal-lang/crystal": {
       "name": "crystal",
@@ -66948,7 +66958,7 @@
       "stars": 34,
       "starsToday": 0,
       "addedAt": "2026-12-19T12:08:44.097Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "ocaml": {
@@ -66970,7 +66980,7 @@
       "stars": 1956,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ocaml/opam": {
       "name": "opam",
@@ -67040,7 +67050,7 @@
       "stars": 3532,
       "starsToday": 4,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "rocq-prover/rocq": {
       "name": "rocq",
@@ -67077,20 +67087,20 @@
       "owner": "oxcaml",
       "url": "https://github.com/oxcaml/oxcaml",
       "description": "OCaml - Oxidized!",
-      "stars": 984,
+      "stars": 985,
       "starsToday": 3,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "AeneasVerif/aeneas": {
       "name": "aeneas",
       "owner": "AeneasVerif",
       "url": "https://github.com/AeneasVerif/aeneas",
       "description": "A verification toolchain for Rust programs",
-      "stars": 1530,
+      "stars": 1534,
       "starsToday": 17,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "janestreet/bonsai": {
       "name": "bonsai",
@@ -67160,7 +67170,7 @@
       "stars": 7496,
       "starsToday": 2,
       "addedAt": "2026-08-30T11:55:10.808Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "facebook/pyre-check": {
       "name": "pyre-check",
@@ -67210,7 +67220,7 @@
       "stars": 15796,
       "starsToday": 3,
       "addedAt": "2026-10-28T22:35:29.180Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "geocaml/ocaml-tiff": {
       "name": "ocaml-tiff",
@@ -67262,7 +67272,7 @@
       "stars": 4364,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "dotnet/performance": {
       "name": "performance",
@@ -67341,10 +67351,10 @@
       "owner": "ChrisTitusTech",
       "url": "https://github.com/ChrisTitusTech/winutil",
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
-      "stars": 68268,
+      "stars": 68278,
       "starsToday": 309,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "actions/runner-images": {
       "name": "runner-images",
@@ -67361,10 +67371,10 @@
       "owner": "Raphire",
       "url": "https://github.com/Raphire/Win11Debloat",
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
-      "stars": 66215,
+      "stars": 66242,
       "starsToday": 314,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ScoopInstaller/Scoop": {
       "name": "Scoop",
@@ -67374,7 +67384,7 @@
       "stars": 24912,
       "starsToday": 10,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "SkipToTheEndpoint/OpenIntuneBaseline": {
       "name": "OpenIntuneBaseline",
@@ -67401,10 +67411,10 @@
       "owner": "psmux",
       "url": "https://github.com/psmux/psmux",
       "description": "Tmux on Windows Powershell - tmux for PowerShell, Windows Terminal, cmd.exe. Includes psmux, pmux, and tmux commands. This is native High-Performance Tmux designed for Windows in Rust 🦀",
-      "stars": 4006,
+      "stars": 4009,
       "starsToday": 3,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "microsoft/undocked": {
       "name": "undocked",
@@ -67424,7 +67434,7 @@
       "stars": 22074,
       "starsToday": 1,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "zoicware/RemoveWindowsAI": {
       "name": "RemoveWindowsAI",
@@ -67601,10 +67611,10 @@
       "owner": "microsoft",
       "url": "https://github.com/microsoft/hve-core",
       "description": "A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot",
-      "stars": 1699,
-      "starsToday": 6,
+      "stars": 1700,
+      "starsToday": 0,
       "addedAt": "2026-08-05T14:33:11.381Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "microsoft/work-iq": {
       "name": "work-iq",
@@ -67654,7 +67664,7 @@
       "stars": 10647,
       "starsToday": 2,
       "addedAt": "2026-08-06T12:15:14.519Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "ScoopInstaller/Main": {
       "name": "Main",
@@ -67662,9 +67672,9 @@
       "url": "https://github.com/ScoopInstaller/Main",
       "description": "📦 The default bucket for Scoop.",
       "stars": 1898,
-      "starsToday": 1,
+      "starsToday": 0,
       "addedAt": "2026-08-07T13:39:42.756Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "microsoft/WindowsDeveloperConfig": {
       "name": "WindowsDeveloperConfig",
@@ -68151,10 +68161,10 @@
       "owner": "dhicoc",
       "url": "https://github.com/dhicoc/dsh-reverse-skill",
       "description": "Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineering, authorized pentesting and security research skill pack.",
-      "stars": 633,
+      "stars": 636,
       "starsToday": 14,
       "addedAt": "2026-10-24T15:57:14.957Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Alephgsm/SAMSUNG-EDL-Loaders": {
       "name": "SAMSUNG-EDL-Loaders",
@@ -68304,7 +68314,7 @@
       "stars": 21,
       "starsToday": 1,
       "addedAt": "2026-12-16T21:04:14.013Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     }
   },
   "solidity": {
@@ -68316,7 +68326,7 @@
       "stars": 241,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "a16z/erc4626-tests": {
       "name": "erc4626-tests",
@@ -68326,7 +68336,7 @@
       "stars": 228,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "foundry-rs/forge-std": {
       "name": "forge-std",
@@ -68336,7 +68346,7 @@
       "stars": 1067,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "OpenZeppelin/openzeppelin-contracts": {
       "name": "openzeppelin-contracts",
@@ -68346,7 +68356,7 @@
       "stars": 27399,
       "starsToday": 4,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "Arachnid/solidity-stringutils": {
       "name": "solidity-stringutils",
@@ -68366,7 +68376,7 @@
       "stars": 4290,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "smartcontractkit/chainlink-brownie-contracts": {
       "name": "chainlink-brownie-contracts",
@@ -68386,7 +68396,7 @@
       "stars": 3404,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "OpenZeppelin/openzeppelin-foundry-upgrades": {
       "name": "openzeppelin-foundry-upgrades",
@@ -68396,7 +68406,7 @@
       "stars": 258,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "tempoxyz/tempo-std": {
       "name": "tempo-std",
@@ -68416,7 +68426,7 @@
       "stars": 2563,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "0xProject/0x-settler": {
       "name": "0x-settler",
@@ -68476,7 +68486,7 @@
       "stars": 958,
       "starsToday": 0,
       "addedAt": "2026-08-03T09:15:43.458Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "morpho-org/morpho-blue-oracles": {
       "name": "morpho-blue-oracles",
@@ -68536,7 +68546,7 @@
       "stars": 155,
       "starsToday": 0,
       "addedAt": "2026-08-03T15:16:43.352Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "GNSPS/solidity-bytes-utils": {
       "name": "solidity-bytes-utils",
@@ -68556,7 +68566,7 @@
       "stars": 786,
       "starsToday": 1,
       "addedAt": "2026-08-04T11:17:44.857Z",
-      "lastSeenAt": "2026-12-19T17:05:40.495Z"
+      "lastSeenAt": "2026-12-19T21:18:29.760Z"
     },
     "coinbase/smart-wallet": {
       "name": "smart-wallet",
